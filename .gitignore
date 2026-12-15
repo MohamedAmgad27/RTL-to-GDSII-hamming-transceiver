@@ -1,0 +1,25 @@
+﻿# Course description PDFs
+*.pdf
+
+# Vivado generated project/simulation build artifacts (keep .xpr and .wcfg if needed)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.jou
+*.log
+*.str
+.Xil/
+
+# Synopsys temporary/lock files
+*.svf
+alib-52/
+command.log
+default.svf
+filenames.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

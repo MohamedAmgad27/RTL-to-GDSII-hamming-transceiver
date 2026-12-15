@@ -1,0 +1,65 @@
+Hamming (15,11) golden model   (15-Dec-2026 02:17:03)
+
+=== 1. Header word ===
+Header data 11'h7EB -> parity 4'hE -> header word 15'h7EBE
+
+=== 2. Known codewords: project spec vs MATLAB encode() ===
+data 11'h7EB
+  project  {DATA | P3 P2 P1 P0}      : 11111101011 | 1110   = 15'h7EBE
+  MATLAB   [parity(4) | message(11)] : 1110 | 11111101011
+  MATLAB with parity moved to the end : 11111101011 | 1110   = 15'h7EBE
+data 11'h000
+  project  {DATA | P3 P2 P1 P0}      : 00000000000 | 0000   = 15'h0000
+  MATLAB   [parity(4) | message(11)] : 0000 | 00000000000
+  MATLAB with parity moved to the end : 00000000000 | 0000   = 15'h0000
+data 11'h7FF
+  project  {DATA | P3 P2 P1 P0}      : 11111111111 | 1111   = 15'h7FFF
+  MATLAB   [parity(4) | message(11)] : 1111 | 11111111111
+  MATLAB with parity moved to the end : 11111111111 | 1111   = 15'h7FFF
+data 11'h123
+  project  {DATA | P3 P2 P1 P0}      : 00100100011 | 0100   = 15'h1234
+  MATLAB   [parity(4) | message(11)] : 0100 | 00100100011
+  MATLAB with parity moved to the end : 00100100011 | 0100   = 15'h1234
+(encoder used: encode(msg,15,11,'hamming/binary'))
+
+=== 3. Cross-check against MATLAB encode() ===
+Encoder used: encode(msg,15,11,'hamming/binary')
+MATLAB codeword with parity moved from the front to the back equals the project codeword
+  for 2048 / 2048 data words.   (MATLAB output used unchanged: 2 / 2048)
+RESULT: MATLAB layout is [p1 p2 p3 p4 | D10..D0]; p1..p4 equal P3 P2 P1 P0 of the spec.
+        Only the PARITY POSITION differs -> project equations CONSISTENT with encode().
+
+=== 4. Error detection simulation ===
+Error-free : 2048 codewords checked, 0 false alarms
+End-to-end, every data word x every error pattern:
+  1-bit errors:   30720 cases, 0 undetected  (detection rate 100.0000 %)
+  2-bit errors:  215040 cases, 0 undetected  (detection rate 100.0000 %)
+All error patterns by weight (syndrome is data independent, so all 2^15-1 patterns are classified):
+  weight   patterns   undetected   detection rate
+       1         15            0       100.00 %
+       2        105            0       100.00 %
+       3        455           35        92.31 %
+       4       1365          105        92.31 %
+       5       3003          168        94.41 %
+       6       5005          280        94.41 %
+       7       6435          435        93.24 %
+       8       6435          435        93.24 %
+       9       5005          280        94.41 %
+      10       3003          168        94.41 %
+      11       1365          105        92.31 %
+      12        455           35        92.31 %
+      13        105            0       100.00 %
+      14         15            0       100.00 %
+      15          1            1         0.00 %
+=> all 1-bit and 2-bit errors are detected (minimum distance 3); some 3+ bit errors
+   map onto another valid codeword and go undetected.
+Figure saved: detection_vs_weight.png
+
+=== 5. Vector files ===
+parity_vectors.txt : 2048 lines  (data parity)
+tx_vectors.txt     : 2048 lines  (data header_word payload_word)
+rx_vectors.txt     : 3000 lines  (word0 word1 exp_valid exp_error exp_data)
+matlab_vectors.txt : 4253 lines  (data hdr_mask pay_mask exp_valid exp_error exp_data)
+   of which 35 are payload-error patterns that alias to a valid codeword (undetected, >=3 bit errors)
+
+Done. Copy the four *_vectors.txt files to the simulation directory.
