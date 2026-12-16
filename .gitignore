@@ -23,3 +23,5 @@ filenames.log
 .DS_Store
 Thumbs.db
 .vscode/
+
+!docs/*.pdf
