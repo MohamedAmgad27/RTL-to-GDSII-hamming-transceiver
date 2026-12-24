@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : area
+Design : transceiver_top
+Version: H-2013.03-ICC
+Date   : Wed Aug 22 15:21:01 2018
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary_ss0p95vn40c (File: /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db)
+
+Number of ports:                           60
+Number of nets:                            71
+Number of cells:                           13
+Number of combinational cells:             11
+Number of sequential cells:                 0
+Number of macros:                           0
+Number of buf/inv:                         11
+Number of references:                       6
+
+Combinational area:        237.271997
+Buf/Inv area:               98.153998
+Noncombinational area:     235.410007
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:           472.682004
+Total area:                 undefined
+
+Core Area:                       506
+Aspect Ratio:                 0.9907
+Utilization Ratio:            0.9513
+
+
+The above information was reported from the logical library. The following are from the physical library:
+
+  Total moveable cell area: 472.7
+  Total fixed cell area: 0.0
+  Total physical cell area: 472.7
+  Core area: (25000 25000 251100 249000)
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ------------
+transceiver_top                    472.6820    100.0   15.6940     0.0000  0.0000  transceiver_top
+u_rx                               195.2440     41.3   86.7160    79.8000  0.0000  rx
+u_rx/u_parity_gen                   28.7280      6.1   28.7280     0.0000  0.0000  parity_gen_1
+u_tx                               261.7440     55.4   77.4060   155.6100  0.0000  tx
+u_tx/u_parity_gen                   28.7280      6.1   28.7280     0.0000  0.0000  parity_gen_0
+--------------------------------  ---------  -------  --------  ---------  ------  ------------
+Total                                                 237.2720   235.4100  0.0000
+
+1

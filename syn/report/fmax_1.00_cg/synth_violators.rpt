@@ -1,0 +1,49 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : transceiver_top
+Version: H-2013.03
+Date   : Wed Aug 22 15:06:47 2018
+****************************************
+
+
+   min_delay/hold ('clk' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   u_tx/data_reg_reg[0]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[1]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[2]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[3]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[4]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[5]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[6]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[7]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[8]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[9]/D       0.08           0.06 r        -0.02  (VIOLATED)
+   u_tx/data_reg_reg[10]/D      0.08           0.06 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[0]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[5]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[1]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[6]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[2]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[4]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[3]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[9]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[10]/D       0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[7]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_rx/rx_data_reg[8]/D        0.09           0.07 r        -0.02  (VIOLATED)
+   u_tx/tx_busy_reg/SI          0.07           0.06 f        -0.01  (VIOLATED)
+
+
+   max_area
+
+                             Required        Actual
+   Design                      Area           Area           Slack
+   -----------------------------------------------------------------
+   transceiver_top              0.00         355.64        -355.64  (VIOLATED)
+
+
+1

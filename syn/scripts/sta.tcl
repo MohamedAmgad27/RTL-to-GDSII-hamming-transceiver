@@ -1,7 +1,7 @@
 #===============================================================================
 # File    : syn/scripts/sta.tcl
 # Purpose : Pre-layout Multi-Corner STA in Synopsys PrimeTime (SS, TT, FF)
-#           Course reference: 05_Synthesis_Verification_and_DFT.md (p. 55)
+#           Reports exact Setup & Hold WNS (positive or negative) per corner.
 #===============================================================================
 
 set design  "transceiver_top"
@@ -27,11 +27,15 @@ link
 read_sdc ${out_dir}/${design}.sdc
 update_timing -full
 
-report_timing -delay_type max -max_paths 10 -significant_digits 4 > ${rpt_dir}/timing_setup.rpt
-report_timing -delay_type min -max_paths 10 -significant_digits 4 > ${rpt_dir}/timing_hold.rpt
-report_constraint -all_violators                                  > ${rpt_dir}/violators.rpt
-report_global_timing                                              > ${rpt_dir}/global_timing.rpt
-write_sdf -version 2.1                                            ${rpt_dir}/${design}_${CORNER}.sdf
+report_timing -delay_type max -slack_lesser_than 100.0 -max_paths 10 -transition_time -nets -input_pins -capacitance -nosplit -significant_digits 4 > ${rpt_dir}/timing_setup.rpt
+report_timing -delay_type min -slack_lesser_than 100.0 -max_paths 10 -transition_time -nets -input_pins -capacitance -nosplit -significant_digits 4 > ${rpt_dir}/timing_hold.rpt
+report_constraint -all_violators -nosplit                                                                                                           > ${rpt_dir}/violators.rpt
+report_global_timing                                                                                                                                > ${rpt_dir}/global_timing.rpt
+write_sdf -version 2.1                                                                                                                              ${rpt_dir}/${design}_${CORNER}.sdf
 
-puts "=== PRE-LAYOUT STA COMPLETE: tag=${RUN_TAG}, corner=${CORNER} ==="
+set sp [get_timing_paths -delay_type max -nworst 1]
+set hp [get_timing_paths -delay_type min -nworst 1]
+set sw [get_attribute $sp slack]
+set hw [get_attribute $hp slack]
+puts [format "STA_SUMMARY | tag=%-12s | corner=%-11s | setup=%+.4f ns | hold=%+.4f ns" $RUN_TAG $CORNER $sw $hw]
 quit

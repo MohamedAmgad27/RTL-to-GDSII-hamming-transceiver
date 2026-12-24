@@ -1,0 +1,82 @@
+ 
+****************************************
+  Report : Chip Summary
+  Design : transceiver_top
+  Version: H-2013.03-ICC
+  Date   : Wed Aug 22 15:20:58 2018
+****************************************
+Std cell utilization: 93.33%  (1777/(1904-0))
+(Non-fixed + Fixed)
+Std cell utilization: 95.13%  (1777/(1904-36))
+(Non-fixed only)
+Chip area:            1904     sites, bbox (2.50 2.50 25.11 24.90) um
+Std cell area:        1777     sites, (non-fixed:1777   fixed:0)
+                      225      cells, (non-fixed:225    fixed:0)
+Macro cell area:      0        sites
+                      0        cells
+Placement blockages:  0        sites, (excluding fixed std cells)
+                      36       sites, (include fixed std cells & chimney area)
+                      0        sites, (complete p/g net blockages)
+Routing blockages:    0        sites, (partial p/g net blockages)
+                      0        sites, (routing blockages and signal pre-route)
+Lib cell count:       22 
+Avg. std cell width:  1.30 um 
+Site array:           unit     (width: 0.19 um, height: 1.40 um, rows: 16)
+Physical DB scale:    10000 db_unit = 1 um 
+
+ 
+****************************************
+  Report : pnet options
+  Design : transceiver_top
+  Version: H-2013.03-ICC
+  Date   : Wed Aug 22 15:20:58 2018
+****************************************
+
+
+--------------------------------------------------------------------
+Layer      Blockage   Min_width   Min_height   Via_additive     Density
+--------------------------------------------------------------------
+metal1     none          ---         ---       via additive      ---
+metal2     none          ---         ---       via additive      ---
+metal3     none          ---         ---       via additive      ---
+metal4     none          ---         ---       via additive      ---
+metal5     none          ---         ---       via additive      ---
+metal6     none          ---         ---       via additive      ---
+metal7     none          ---         ---       via additive      ---
+metal8     none          ---         ---       via additive      ---
+metal9     none          ---         ---       via additive      ---
+metal10    none          ---         ---       via additive      ---
+
+**********************************
+      Sub-Region Utilization      
+**********************************
+-------------------------------------------------------------
+ region_llx  region_lly  region_urx  region_ury  utilization
+-------------------------------------------------------------
+      2.50       2.50       9.50       9.50        0.93
+      2.50       9.50       9.50      16.50        0.98
+      2.50      16.50       9.50      23.50        0.94
+      2.50      23.50       9.50      24.90        0.95
+      9.50       2.50      16.50       9.50        0.99
+      9.50       9.50      16.50      16.50        0.95
+      9.50      16.50      16.50      23.50        0.96
+      9.50      23.50      16.50      24.90        0.97
+     16.50       2.50      23.50       9.50        0.95
+     16.50       9.50      23.50      16.50        0.97
+     16.50      16.50      23.50      23.50        0.94
+     16.50      23.50      23.50      24.90        0.95
+     23.50       2.50      25.11       9.50        0.80
+     23.50       9.50      25.11      16.50        1.00
+     23.50      16.50      25.11      23.50        0.84
+     23.50      23.50      25.11      24.90        1.00
+-----------------------------------------------------------
+
+Number of regions with placement utilization 0 - 0.125 is 0 (0.00%)
+Number of regions with placement utilization 0.125 - 0.25 is 0 (0.00%)
+Number of regions with placement utilization 0.25 - 0.375 is 0 (0.00%)
+Number of regions with placement utilization 0.375 - 0.5 is 0 (0.00%)
+Number of regions with placement utilization 0.5 - 0.625 is 0 (0.00%)
+Number of regions with placement utilization 0.625 - 0.75 is 0 (0.00%)
+Number of regions with placement utilization 0.75 - 0.875 is 2 (12.50%)
+Number of regions with placement utilization 0.875 - 1 is 14 (87.50%)
+1

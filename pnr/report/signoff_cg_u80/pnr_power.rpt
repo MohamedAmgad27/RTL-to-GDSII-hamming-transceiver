@@ -1,0 +1,51 @@
+Warning: The following library cells don't have power description:TAP   (PWR-682)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : transceiver_top
+Version: H-2013.03-ICC
+Date   : Wed Aug 22 15:08:41 2018
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary_ss0p95vn40c (File: /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db)
+
+
+Operating Conditions: worst_low   Library: NangateOpenCellLibrary_ss0p95vn40c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+transceiver_top        5K_hvratio_1_1    NangateOpenCellLibrary_ss0p95vn40c
+
+
+Global Operating Voltage = 0.95 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+transceiver_top                          76.494  218.722 1.81e+03  297.022 100.0
+  u_tx (tx)                              49.720  155.771  822.622  206.313  69.5
+    u_parity_gen (parity_gen_0)           1.962    3.561  111.175    5.634   1.9
+    clk_gate_data_reg_reg (SNPS_CLOCK_GATE_HIGH_tx)
+                                          6.365    6.393   42.490   12.800   4.3
+  u_rx (rx)                              15.712   55.212  612.593   71.536  24.1
+    u_parity_gen (parity_gen_1)           8.444   12.508  141.208   21.093   7.1
+    clk_gate_rx_data_reg (SNPS_CLOCK_GATE_HIGH_rx)
+                                       7.11e-04    3.710   52.147    3.763   1.3
+1

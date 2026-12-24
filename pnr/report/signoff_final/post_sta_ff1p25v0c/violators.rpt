@@ -1,0 +1,33 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Wed Aug 22 15:21:17 2018
+****************************************
+
+
+
+
+   max_capacitance
+
+                             Required        Actual
+   Pin                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   u_tx/U32/ZN                 24.60          25.96          -1.36  (VIOLATED)
+   u_tx/U36/ZN                 24.60          25.72          -1.12  (VIOLATED)
+   u_tx/U26/ZN                 24.60          25.54          -0.93  (VIOLATED)
+   u_tx/U24/ZN                 24.60          25.52          -0.91  (VIOLATED)
+   u_tx/U34/ZN                 24.60          25.52          -0.91  (VIOLATED)
+
+
+   max_area
+
+                             Required        Actual
+   Design                       Area           Area          Slack
+   -----------------------------------------------------------------
+   transceiver_top              0.00         472.68        -472.68  (VIOLATED)
+
+
+1

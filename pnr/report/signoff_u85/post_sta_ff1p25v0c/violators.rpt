@@ -1,0 +1,21 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Wed Aug 22 15:11:01 2018
+****************************************
+
+
+
+
+   max_area
+
+                             Required        Actual
+   Design                       Area           Area          Slack
+   -----------------------------------------------------------------
+   transceiver_top              0.00         426.66        -426.66  (VIOLATED)
+
+
+1

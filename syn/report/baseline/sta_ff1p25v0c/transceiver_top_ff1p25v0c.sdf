@@ -1,7 +1,7 @@
 (DELAYFILE
 (SDFVERSION "OVI 2.1")
 (DESIGN "transceiver_top")
-(DATE "Wed Aug 22 14:44:53 2018")
+(DATE "Wed Aug 22 15:07:08 2018")
 (VENDOR "NangateOpenCellLibrary_ff1p25v0c")
 (PROGRAM "Synopsys PrimeTime")
 (VERSION "G-2012.06-SP2")
@@ -17,6 +17,15 @@
   (DELAY
     (ABSOLUTE
     (INTERCONNECT u_tx/U41/ZN u_tx/U40/A (0.013::0.013) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U54/ZN u_tx/U47/B2 (0.027::0.027) (0.023::0.023))
     )
   )
 )
@@ -43,25 +52,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U5/Z u_tx/tx_link_out_reg_4_/RN (0.022::0.022) (0.022::0.022))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U4/ZN u_tx/U41/A (0.026::0.026) (0.025::0.025))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_3_/Q u_tx/U41/B1 (0.017::0.017) (0.016::0.016))
+    (INTERCONNECT u_tx/U26/ZN u_tx/data_reg_reg_4_/D (0.009::0.009) (0.009::0.009))
     )
   )
 )
@@ -79,286 +70,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U7/ZN u_tx/U4/A (0.027::0.027) (0.025::0.025))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U43/ZN u_tx/U42/A (0.013::0.013) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U4/ZN u_tx/U43/A (0.026::0.026) (0.025::0.025))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U54/ZN u_tx/U43/B2 (0.027::0.027) (0.023::0.023))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U45/ZN u_tx/U44/A (0.013::0.013) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U4/ZN u_tx/U45/A (0.026::0.026) (0.025::0.025))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/state_reg_0_/QN u_tx/U7/A2 (0.014::0.014) (0.013::0.013))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_5_/Q u_tx/U43/B1 (0.016::0.016) (0.014::0.014))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_6_/Q u_tx/U45/B1 (0.016::0.016) (0.014::0.014))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U54/ZN u_tx/U45/B2 (0.027::0.027) (0.023::0.023))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U9/ZN u_tx/U8/A2 (0.012::0.012) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U7/ZN u_tx/U8/A1 (0.025::0.025) (0.025::0.025))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U47/ZN u_tx/U46/A (0.013::0.013) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/u_parity_gen/U10/Z u_tx/U9/A1 (0.012::0.012) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U54/ZN u_tx/U9/A2 (0.026::0.026) (0.025::0.025))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U3/ZN u_tx/U47/A (0.018::0.018) (0.017::0.017))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_7_/Q u_tx/U47/B1 (0.017::0.017) (0.016::0.016))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U54/ZN u_tx/U47/B2 (0.027::0.027) (0.023::0.023))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U49/ZN u_tx/U48/A (0.013::0.013) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_8_/Q u_tx/U49/B1 (0.017::0.017) (0.016::0.016))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U54/ZN u_tx/U49/B2 (0.027::0.027) (0.023::0.023))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U3/ZN u_tx/U49/A (0.018::0.018) (0.017::0.017))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U6/Z u_tx/data_reg_reg_9_/RN (0.022::0.022) (0.022::0.022))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U16/ZN u_tx/data_reg_reg_9_/D (0.009::0.009) (0.009::0.009))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U26/ZN u_tx/data_reg_reg_4_/D (0.009::0.009) (0.009::0.009))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U6/Z u_tx/data_reg_reg_4_/RN (0.022::0.022) (0.022::0.022))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U5/Z u_tx/tx_link_out_reg_7_/RN (0.022::0.022) (0.022::0.022))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U44/ZN u_tx/tx_link_out_reg_10_/D (0.009::0.009) (0.009::0.009))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U40/ZN u_tx/tx_link_out_reg_7_/D (0.009::0.009) (0.009::0.009))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U10/ZN u_tx/tx_link_out_reg_2_/D (0.009::0.009) (0.009::0.009))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U21/ZN u_tx/U20/A (0.013::0.013) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U54/ZN u_tx/state_reg_1_/D (0.020::0.020) (0.019::0.019))
+    (INTERCONNECT u_tx/U5/Z u_tx/tx_link_out_reg_4_/RN (0.022::0.022) (0.022::0.022))
     )
   )
 )
@@ -376,7 +88,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U5/Z u_tx/state_reg_1_/RN (0.022::0.022) (0.022::0.022))
+    (INTERCONNECT u_tx/U43/ZN u_tx/U42/A (0.013::0.013) (0.012::0.012))
     )
   )
 )
@@ -385,7 +97,34 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U7/ZN u_tx/U21/A1 (0.027::0.027) (0.025::0.025))
+    (INTERCONNECT u_tx/U4/ZN u_tx/U41/A (0.026::0.026) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U54/ZN u_tx/state_reg_1_/D (0.020::0.020) (0.019::0.019))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/data_reg_reg_5_/Q u_tx/U43/B1 (0.016::0.016) (0.014::0.014))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/data_reg_reg_3_/Q u_tx/U41/B1 (0.017::0.017) (0.016::0.016))
     )
   )
 )
@@ -403,7 +142,43 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
+    (INTERCONNECT u_tx/U45/ZN u_tx/U44/A (0.013::0.013) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U7/ZN u_tx/U4/A (0.027::0.027) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
     (INTERCONNECT u_tx/U4/ZN u_tx/U21/B1 (0.025::0.025) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U4/ZN u_tx/U45/A (0.026::0.026) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U4/ZN u_tx/U43/A (0.026::0.026) (0.025::0.025))
     )
   )
 )
@@ -421,7 +196,214 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
+    (INTERCONNECT u_tx/U54/ZN u_tx/U45/B2 (0.027::0.027) (0.023::0.023))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U54/ZN u_tx/U43/B2 (0.027::0.027) (0.023::0.023))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U9/ZN u_tx/U8/A2 (0.012::0.012) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/state_reg_0_/QN u_tx/U7/A2 (0.014::0.014) (0.013::0.013))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
     (INTERCONNECT u_tx/U7/ZN u_tx/U23/A1 (0.027::0.027) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/u_parity_gen/U10/Z u_tx/U9/A1 (0.012::0.012) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/data_reg_reg_6_/Q u_tx/U45/B1 (0.016::0.016) (0.014::0.014))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U4/ZN u_tx/U23/B1 (0.025::0.025) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U3/ZN u_tx/U47/A (0.018::0.018) (0.017::0.017))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U7/ZN u_tx/U8/A1 (0.025::0.025) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U49/ZN u_tx/U48/A (0.013::0.013) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U47/ZN u_tx/U46/A (0.013::0.013) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/data_reg_reg_8_/Q u_tx/U49/B1 (0.017::0.017) (0.016::0.016))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U54/ZN u_tx/U9/A2 (0.026::0.026) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U16/ZN u_tx/data_reg_reg_9_/D (0.009::0.009) (0.009::0.009))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/data_reg_reg_7_/Q u_tx/U47/B1 (0.017::0.017) (0.016::0.016))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U6/Z u_tx/data_reg_reg_4_/RN (0.022::0.022) (0.022::0.022))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U3/ZN u_tx/U49/A (0.018::0.018) (0.017::0.017))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U5/Z u_tx/tx_link_out_reg_7_/RN (0.022::0.022) (0.022::0.022))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U54/ZN u_tx/U49/B2 (0.027::0.027) (0.023::0.023))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U10/ZN u_tx/tx_link_out_reg_2_/D (0.009::0.009) (0.009::0.009))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U6/Z u_tx/data_reg_reg_9_/RN (0.022::0.022) (0.022::0.022))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U5/Z u_tx/state_reg_1_/RN (0.022::0.022) (0.022::0.022))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U40/ZN u_tx/tx_link_out_reg_7_/D (0.009::0.009) (0.009::0.009))
     )
   )
 )
@@ -439,7 +421,16 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U4/ZN u_tx/U23/B1 (0.025::0.025) (0.025::0.025))
+    (INTERCONNECT u_tx/U44/ZN u_tx/tx_link_out_reg_10_/D (0.009::0.009) (0.009::0.009))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U21/ZN u_tx/U20/A (0.013::0.013) (0.012::0.012))
     )
   )
 )
@@ -466,15 +457,6 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U7/ZN u_tx/U25/A1 (0.027::0.027) (0.025::0.025))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
     (INTERCONNECT u_tx/U4/ZN u_tx/U25/B1 (0.025::0.025) (0.025::0.025))
     )
   )
@@ -485,6 +467,15 @@
   (DELAY
     (ABSOLUTE
     (INTERCONNECT u_tx/U27/ZN u_tx/U26/A (0.013::0.013) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U7/ZN u_tx/U25/A1 (0.027::0.027) (0.025::0.025))
     )
   )
 )
@@ -538,6 +529,15 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
+    (INTERCONNECT u_tx/U7/ZN u_tx/U21/A1 (0.027::0.027) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
     (INTERCONNECT u_tx/U6/Z u_tx/data_reg_reg_7_/RN (0.022::0.022) (0.022::0.022))
     )
   )
@@ -556,7 +556,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U4/ZN u_tx/U29/B1 (0.025::0.025) (0.025::0.025))
+    (INTERCONNECT u_tx/data_reg_reg_3_/Q u_tx/U29/A2 (0.018::0.018) (0.015::0.015))
     )
   )
 )
@@ -565,7 +565,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_3_/Q u_tx/U29/A2 (0.018::0.018) (0.015::0.015))
+    (INTERCONNECT u_tx/U4/ZN u_tx/U29/B1 (0.025::0.025) (0.025::0.025))
     )
   )
 )
@@ -592,7 +592,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U50/ZN u_tx/tx_link_out_reg_13_/D (0.009::0.009) (0.009::0.009))
+    (INTERCONNECT u_tx/U5/Z u_tx/tx_link_out_reg_13_/RN (0.022::0.022) (0.022::0.022))
     )
   )
 )
@@ -601,7 +601,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U5/Z u_tx/tx_link_out_reg_13_/RN (0.022::0.022) (0.022::0.022))
+    (INTERCONNECT u_tx/U50/ZN u_tx/tx_link_out_reg_13_/D (0.009::0.009) (0.009::0.009))
     )
   )
 )
@@ -646,7 +646,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U5/Z u_tx/tx_link_out_reg_5_/RN (0.022::0.022) (0.022::0.022))
+    (INTERCONNECT u_tx/U3/ZN u_tx/U51/A (0.018::0.018) (0.017::0.017))
     )
   )
 )
@@ -655,7 +655,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U3/ZN u_tx/U51/A (0.018::0.018) (0.017::0.017))
+    (INTERCONNECT u_tx/U5/Z u_tx/tx_link_out_reg_5_/RN (0.022::0.022) (0.022::0.022))
     )
   )
 )
@@ -907,7 +907,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U4/ZN u_tx/U31/B1 (0.025::0.025) (0.025::0.025))
+    (INTERCONNECT u_tx/U33/ZN u_tx/U32/A (0.013::0.013) (0.012::0.012))
     )
   )
 )
@@ -916,7 +916,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U33/ZN u_tx/U32/A (0.013::0.013) (0.012::0.012))
+    (INTERCONNECT u_tx/U4/ZN u_tx/U31/B1 (0.025::0.025) (0.025::0.025))
     )
   )
 )
@@ -934,7 +934,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_1_/Q u_tx/U33/A2 (0.016::0.016) (0.014::0.014))
+    (INTERCONNECT u_tx/U4/ZN u_tx/U33/B1 (0.025::0.025) (0.025::0.025))
     )
   )
 )
@@ -943,7 +943,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U4/ZN u_tx/U33/B1 (0.025::0.025) (0.025::0.025))
+    (INTERCONNECT u_tx/data_reg_reg_1_/Q u_tx/U33/A2 (0.016::0.016) (0.014::0.014))
     )
   )
 )
@@ -961,7 +961,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U7/ZN u_tx/U35/A1 (0.027::0.027) (0.025::0.025))
+    (INTERCONNECT u_tx/data_reg_reg_0_/Q u_tx/U35/A2 (0.016::0.016) (0.014::0.014))
     )
   )
 )
@@ -970,7 +970,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_0_/Q u_tx/U35/A2 (0.016::0.016) (0.014::0.014))
+    (INTERCONNECT u_tx/U7/ZN u_tx/U35/A1 (0.027::0.027) (0.025::0.025))
     )
   )
 )
@@ -1132,7 +1132,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U8/ZN u_tx/tx_link_out_reg_1_/D (0.009::0.009) (0.009::0.009))
+    (INTERCONNECT u_tx/U7/ZN u_tx/U10/A1 (0.025::0.025) (0.025::0.025))
     )
   )
 )
@@ -1141,7 +1141,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U7/ZN u_tx/U10/A1 (0.025::0.025) (0.025::0.025))
+    (INTERCONNECT u_tx/U8/ZN u_tx/tx_link_out_reg_1_/D (0.009::0.009) (0.009::0.009))
     )
   )
 )
@@ -1159,7 +1159,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U3/ZN u_tx/state_reg_0_/D (0.013::0.013) (0.013::0.013))
+    (INTERCONNECT u_tx/U6/Z u_tx/state_reg_0_/RN (0.022::0.022) (0.022::0.022))
     )
   )
 )
@@ -1168,7 +1168,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U6/Z u_tx/state_reg_0_/RN (0.022::0.022) (0.022::0.022))
+    (INTERCONNECT u_tx/U3/ZN u_tx/state_reg_0_/D (0.013::0.013) (0.013::0.013))
     )
   )
 )
@@ -1213,7 +1213,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U54/ZN u_tx/U13/A2 (0.026::0.026) (0.025::0.025))
+    (INTERCONNECT u_tx/u_parity_gen/U3/Z u_tx/U13/A1 (0.012::0.012) (0.012::0.012))
     )
   )
 )
@@ -1222,7 +1222,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/u_parity_gen/U3/Z u_tx/U13/A1 (0.012::0.012) (0.012::0.012))
+    (INTERCONNECT u_tx/U54/ZN u_tx/U13/A2 (0.026::0.026) (0.025::0.025))
     )
   )
 )
@@ -1276,7 +1276,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_7_/Q u_tx/u_parity_gen/U9/B (0.023::0.023) (0.024::0.024))
+    (INTERCONNECT u_tx/data_reg_reg_9_/Q u_tx/u_parity_gen/U9/A (0.021::0.021) (0.022::0.022))
     )
   )
 )
@@ -1285,7 +1285,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_9_/Q u_tx/u_parity_gen/U9/A (0.021::0.021) (0.022::0.022))
+    (INTERCONNECT u_tx/data_reg_reg_7_/Q u_tx/u_parity_gen/U9/B (0.023::0.023) (0.024::0.024))
     )
   )
 )
@@ -1303,7 +1303,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/u_parity_gen/U17/Z u_tx/u_parity_gen/U11/A (0.018::0.018) (0.018::0.018))
+    (INTERCONNECT u_tx/u_parity_gen/U11/Z u_tx/u_parity_gen/U10/B (0.017::0.017) (0.017::0.017))
     )
   )
 )
@@ -1312,7 +1312,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/u_parity_gen/U11/Z u_tx/u_parity_gen/U10/B (0.017::0.017) (0.017::0.017))
+    (INTERCONNECT u_tx/u_parity_gen/U17/Z u_tx/u_parity_gen/U11/A (0.018::0.018) (0.018::0.018))
     )
   )
 )
@@ -1546,7 +1546,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/U7/ZN u_tx/U15/A1 (0.027::0.027) (0.025::0.025))
+    (INTERCONNECT u_tx/data_reg_reg_1_/Q u_tx/u_parity_gen/U17/B (0.021::0.021) (0.022::0.022))
     )
   )
 )
@@ -1555,7 +1555,16 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_10_/Q u_tx/U15/A2 (0.018::0.018) (0.015::0.015))
+    (INTERCONNECT u_tx/data_reg_reg_2_/Q u_tx/u_parity_gen/U17/A (0.021::0.021) (0.022::0.022))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U7/ZN u_tx/U15/A1 (0.027::0.027) (0.025::0.025))
     )
   )
 )
@@ -1573,7 +1582,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_1_/Q u_tx/u_parity_gen/U17/B (0.021::0.021) (0.022::0.022))
+    (INTERCONNECT u_tx/data_reg_reg_10_/Q u_tx/U15/A2 (0.018::0.018) (0.015::0.015))
     )
   )
 )
@@ -1583,6 +1592,15 @@
   (DELAY
     (ABSOLUTE
     (INTERCONNECT u_tx/U17/ZN u_tx/U16/A (0.013::0.013) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/U4/ZN u_tx/U17/B1 (0.025::0.025) (0.025::0.025))
     )
   )
 )
@@ -1609,43 +1627,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_tx/data_reg_reg_2_/Q u_tx/u_parity_gen/U17/A (0.021::0.021) (0.022::0.022))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U4/ZN u_tx/U17/B1 (0.025::0.025) (0.025::0.025))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
     (INTERCONNECT u_tx/state_reg_1_/QN u_tx/tx_busy_reg/D (0.011::0.011) (0.010::0.010))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/state_reg_0_/QN u_tx/tx_busy_reg/SE (0.016::0.016) (0.016::0.016))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_tx/U19/ZN u_tx/U18/A (0.013::0.013) (0.012::0.012))
     )
   )
 )
@@ -1673,6 +1655,15 @@
   (DELAY
     (ABSOLUTE
     (INTERCONNECT u_tx/U4/ZN u_tx/U19/B1 (0.025::0.025) (0.025::0.025))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_tx/state_reg_0_/QN u_tx/tx_busy_reg/SE (0.016::0.016) (0.016::0.016))
     )
   )
 )
@@ -1771,7 +1762,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U53/ZN u_rx/U3/S (0.025::0.025) (0.024::0.024))
+    (INTERCONNECT u_rx/rx_data_reg_6_/Q u_rx/U3/B (0.009::0.009) (0.009::0.009))
     )
   )
 )
@@ -1780,7 +1771,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/rx_data_reg_6_/Q u_rx/U3/B (0.009::0.009) (0.009::0.009))
+    (INTERCONNECT u_rx/U53/ZN u_rx/U3/S (0.025::0.025) (0.024::0.024))
     )
   )
 )
@@ -1816,7 +1807,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U53/ZN u_rx/U4/S (0.025::0.025) (0.024::0.024))
+    (INTERCONNECT u_rx/rx_data_reg_7_/Q u_rx/U4/B (0.009::0.009) (0.009::0.009))
     )
   )
 )
@@ -1825,7 +1816,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/rx_data_reg_7_/Q u_rx/U4/B (0.009::0.009) (0.009::0.009))
+    (INTERCONNECT u_rx/U53/ZN u_rx/U4/S (0.025::0.025) (0.024::0.024))
     )
   )
 )
@@ -1978,6 +1969,15 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
+    (INTERCONNECT u_tx/U19/ZN u_tx/U18/A (0.013::0.013) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
     (INTERCONNECT u_rx/U15/ZN u_rx/U9/A (0.015::0.015) (0.014::0.014))
     )
   )
@@ -2014,7 +2014,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U23/ZN u_rx/U20/A1 (0.011::0.011) (0.012::0.012))
+    (INTERCONNECT u_rx/U13/Z u_rx/rx_data_reg_2_/RN (0.022::0.022) (0.022::0.022))
     )
   )
 )
@@ -2023,7 +2023,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U13/Z u_rx/rx_data_reg_2_/RN (0.022::0.022) (0.022::0.022))
+    (INTERCONNECT u_rx/U23/ZN u_rx/U20/A1 (0.011::0.011) (0.012::0.012))
     )
   )
 )
@@ -2041,15 +2041,6 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U21/ZN u_rx/U20/A3 (0.012::0.012) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
     (INTERCONNECT u_rx/U14/ZN u_rx/U20/A4 (0.012::0.012) (0.012::0.012))
     )
   )
@@ -2059,7 +2050,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U11/ZN u_rx/state_reg_1_/D (0.009::0.009) (0.009::0.009))
+    (INTERCONNECT u_rx/U21/ZN u_rx/U20/A3 (0.012::0.012) (0.012::0.012))
     )
   )
 )
@@ -2068,7 +2059,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U13/Z u_rx/state_reg_1_/RN (0.022::0.022) (0.022::0.022))
+    (INTERCONNECT u_rx/U11/ZN u_rx/state_reg_1_/D (0.009::0.009) (0.009::0.009))
     )
   )
 )
@@ -2095,7 +2086,34 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
+    (INTERCONNECT u_rx/U13/Z u_rx/state_reg_1_/RN (0.022::0.022) (0.022::0.022))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_rx/U26/ZN u_rx/U24/A3 (0.012::0.012) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
     (INTERCONNECT u_rx/U30/ZN u_rx/U26/A1 (0.013::0.013) (0.010::0.010))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_rx/U27/ZN u_rx/U24/A2 (0.012::0.012) (0.012::0.012))
     )
   )
 )
@@ -2131,7 +2149,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U27/ZN u_rx/U24/A2 (0.012::0.012) (0.012::0.012))
+    (INTERCONNECT u_rx/U51/ZN u_rx/U27/A2 (0.013::0.013) (0.011::0.011))
     )
   )
 )
@@ -2158,24 +2176,6 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U51/ZN u_rx/U27/A2 (0.013::0.013) (0.011::0.011))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_rx/U26/ZN u_rx/U24/A3 (0.012::0.012) (0.012::0.012))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
     (INTERCONNECT u_rx/U47/ZN u_rx/U27/A4 (0.012::0.012) (0.012::0.012))
     )
   )
@@ -2185,7 +2185,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U24/ZN u_rx/U29/A1 (0.015::0.015) (0.012::0.012))
+    (INTERCONNECT u_rx/u_parity_gen/U3/Z u_rx/U28/B (0.018::0.018) (0.017::0.017))
     )
   )
 )
@@ -2194,7 +2194,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/u_parity_gen/U3/Z u_rx/U28/B (0.018::0.018) (0.017::0.017))
+    (INTERCONNECT u_rx/U24/ZN u_rx/U29/A1 (0.015::0.015) (0.012::0.012))
     )
   )
 )
@@ -2356,7 +2356,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/rx_data_reg_2_/Q u_rx/U32/A1 (0.014::0.014) (0.014::0.014))
+    (INTERCONNECT u_rx/U33/ZN u_rx/U31/B2 (0.012::0.012) (0.012::0.012))
     )
   )
 )
@@ -2365,7 +2365,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U33/ZN u_rx/U31/B2 (0.012::0.012) (0.012::0.012))
+    (INTERCONNECT u_rx/rx_data_reg_2_/Q u_rx/U32/A1 (0.014::0.014) (0.014::0.014))
     )
   )
 )
@@ -2428,7 +2428,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U48/ZN u_rx/U37/B1 (0.014::0.014) (0.013::0.013))
+    (INTERCONNECT u_rx/U38/ZN u_rx/U37/A (0.013::0.013) (0.012::0.012))
     )
   )
 )
@@ -2437,7 +2437,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U38/ZN u_rx/U37/A (0.013::0.013) (0.012::0.012))
+    (INTERCONNECT u_rx/U48/ZN u_rx/U37/B1 (0.014::0.014) (0.013::0.013))
     )
   )
 )
@@ -2509,15 +2509,6 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U13/Z u_rx/rx_data_reg_6_/RN (0.022::0.022) (0.022::0.022))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
     (INTERCONNECT u_rx/U39/ZN u_rx/rx_data_reg_1_/D (0.009::0.009) (0.009::0.009))
     )
   )
@@ -2537,6 +2528,24 @@
   (DELAY
     (ABSOLUTE
     (INTERCONNECT u_rx/U53/ZN u_rx/U10/A1 (0.023::0.023) (0.020::0.020))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_rx/U15/ZN u_rx/U10/A2 (0.014::0.014) (0.014::0.014))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_rx/U13/Z u_rx/rx_data_reg_6_/RN (0.022::0.022) (0.022::0.022))
     )
   )
 )
@@ -2581,15 +2590,6 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/u_parity_gen/U9/Z u_rx/u_parity_gen/U8/B (0.017::0.017) (0.017::0.017))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
     (INTERCONNECT u_rx/u_parity_gen/U13/Z u_rx/u_parity_gen/U10/A (0.016::0.016) (0.016::0.016))
     )
   )
@@ -2599,7 +2599,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U15/ZN u_rx/U10/A2 (0.014::0.014) (0.014::0.014))
+    (INTERCONNECT u_rx/u_parity_gen/U11/Z u_rx/u_parity_gen/U10/B (0.017::0.017) (0.017::0.017))
     )
   )
 )
@@ -2609,15 +2609,6 @@
   (DELAY
     (ABSOLUTE
     (INTERCONNECT u_rx/u_parity_gen/U17/Z u_rx/u_parity_gen/U11/A (0.018::0.018) (0.018::0.018))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_rx/u_parity_gen/U11/Z u_rx/u_parity_gen/U10/B (0.017::0.017) (0.017::0.017))
     )
   )
 )
@@ -2636,15 +2627,6 @@
   (DELAY
     (ABSOLUTE
     (INTERCONNECT u_rx/u_parity_gen/U2/ZN u_rx/u_parity_gen/U1/A (0.016::0.016) (0.015::0.015))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_rx/u_parity_gen/U17/Z u_rx/u_parity_gen/U1/B (0.021::0.021) (0.019::0.019))
     )
   )
 )
@@ -2707,7 +2689,25 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
+    (INTERCONNECT u_rx/u_parity_gen/U17/Z u_rx/u_parity_gen/U1/B (0.021::0.021) (0.019::0.019))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
     (INTERCONNECT u_rx/u_parity_gen/U8/Z u_rx/u_parity_gen/U5/A (0.016::0.016) (0.016::0.016))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_rx/u_parity_gen/U6/Z u_rx/u_parity_gen/U5/B (0.017::0.017) (0.017::0.017))
     )
   )
 )
@@ -2744,6 +2744,15 @@
   (DELAY
     (ABSOLUTE
     (INTERCONNECT u_rx/U18/ZN u_rx/U15/A1 (0.011::0.011) (0.012::0.012))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "transceiver_top")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT u_rx/U17/ZN u_rx/U15/A2 (0.012::0.012) (0.012::0.012))
     )
   )
 )
@@ -2806,7 +2815,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/u_parity_gen/U15/Z u_rx/U18/B (0.018::0.018) (0.017::0.017))
+    (INTERCONNECT u_rx/U20/ZN u_rx/U19/A1 (0.011::0.011) (0.012::0.012))
     )
   )
 )
@@ -2815,7 +2824,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/U20/ZN u_rx/U19/A1 (0.011::0.011) (0.012::0.012))
+    (INTERCONNECT u_rx/u_parity_gen/U15/Z u_rx/U18/B (0.018::0.018) (0.017::0.017))
     )
   )
 )
@@ -2869,16 +2878,7 @@
   (INSTANCE)
   (DELAY
     (ABSOLUTE
-    (INTERCONNECT u_rx/u_parity_gen/U6/Z u_rx/u_parity_gen/U5/B (0.017::0.017) (0.017::0.017))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "transceiver_top")
-  (INSTANCE)
-  (DELAY
-    (ABSOLUTE
-    (INTERCONNECT u_rx/U17/ZN u_rx/U15/A2 (0.012::0.012) (0.012::0.012))
+    (INTERCONNECT u_rx/u_parity_gen/U9/Z u_rx/u_parity_gen/U8/B (0.017::0.017) (0.017::0.017))
     )
   )
 )
@@ -2901,6 +2901,19 @@
   )
 )
 (CELL
+  (CELLTYPE "AOI21_X1")
+  (INSTANCE u_tx/U41)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH B1 ZN (0.016::0.016) (0.011::0.011))
+    (IOPATH B2 ZN (0.026::0.026) (0.011::0.011))
+    (COND (B1==1'b0)&&(B2==1'b0)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
+    (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
+    (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
+    )
+  )
+)
+(CELL
   (CELLTYPE "INV_X1")
   (INSTANCE u_tx/U4)
   (DELAY
@@ -2910,8 +2923,26 @@
   )
 )
 (CELL
+  (CELLTYPE "BUF_X1")
+  (INSTANCE u_tx/U6)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A Z (0.049::0.049) (0.042::0.042))
+    )
+  )
+)
+(CELL
   (CELLTYPE "INV_X1")
   (INSTANCE u_tx/U42)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_tx/U44)
   (DELAY
     (ABSOLUTE
     (IOPATH A ZN (0.007::0.010) (0.005::0.005))
@@ -2928,15 +2959,12 @@
   )
 )
 (CELL
-  (CELLTYPE "AOI21_X1")
-  (INSTANCE u_tx/U41)
+  (CELLTYPE "NAND2_X1")
+  (INSTANCE u_tx/U7)
   (DELAY
     (ABSOLUTE
-    (IOPATH B1 ZN (0.016::0.016) (0.011::0.011))
-    (IOPATH B2 ZN (0.026::0.026) (0.011::0.011))
-    (COND (B1==1'b0)&&(B2==1'b0)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
-    (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
-    (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
+    (IOPATH A1 ZN (0.054::0.054) (0.059::0.059))
+    (IOPATH A2 ZN (0.058::0.058) (0.061::0.061))
     )
   )
 )
@@ -2954,34 +2982,6 @@
   )
 )
 (CELL
-  (CELLTYPE "BUF_X1")
-  (INSTANCE u_tx/U6)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A Z (0.049::0.049) (0.042::0.042))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_tx/U44)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "NAND2_X1")
-  (INSTANCE u_tx/U7)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.054::0.054) (0.059::0.059))
-    (IOPATH A2 ZN (0.058::0.058) (0.061::0.061))
-    )
-  )
-)
-(CELL
   (CELLTYPE "NAND2_X1")
   (INSTANCE u_tx/U8)
   (DELAY
@@ -2989,6 +2989,35 @@
     (IOPATH A1 ZN (0.016::0.016) (0.012::0.012))
     (IOPATH A2 ZN (0.009::0.011) (0.008::0.009))
     )
+  )
+)
+(CELL
+  (CELLTYPE "DFFR_X1")
+  (INSTANCE u_tx/tx_link_out_reg_4_)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH (posedge CK) Q (0.072::0.072) (0.067::0.067))
+    (IOPATH (posedge CK) QN (0.046::0.046) (0.041::0.041))
+    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.032::0.032)))
+    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.112::0.112) ()))
+    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.032::0.032)))
+    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.064::0.064) ()))
+    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.032::0.032)))
+    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.112::0.112) ()))
+    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.032::0.032)))
+    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.064::0.064) ()))
+    )
+  )
+  (TIMINGCHECK
+    (WIDTH (negedge RN) (0.091::0.091))
+    (HOLD (posedge RN) (posedge CK) (0.152::0.152))
+    (RECOVERY (posedge RN) (posedge CK) (-0.036::-0.036))
+    (WIDTH    (COND RN===1'b1  (posedge CK)) (0.101::0.101))
+    (WIDTH    (COND RN===1'b1  (negedge CK)) (0.103::0.103))
+    (SETUP (posedge D)    (COND RN===1'b1  (posedge CK)) (0.032::0.032))
+    (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.016))
+    (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.007::0.007))
+    (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
   )
 )
 (CELL
@@ -3056,35 +3085,6 @@
     (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.020::0.025) (0.010::0.012)))
     (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.020::0.025) (0.010::0.012)))
     )
-  )
-)
-(CELL
-  (CELLTYPE "DFFR_X1")
-  (INSTANCE u_tx/tx_link_out_reg_4_)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH (posedge CK) Q (0.072::0.072) (0.067::0.067))
-    (IOPATH (posedge CK) QN (0.046::0.046) (0.041::0.041))
-    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.032::0.032)))
-    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.112::0.112) ()))
-    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.032::0.032)))
-    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.064::0.064) ()))
-    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.032::0.032)))
-    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.112::0.112) ()))
-    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.032::0.032)))
-    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.064::0.064) ()))
-    )
-  )
-  (TIMINGCHECK
-    (WIDTH (negedge RN) (0.091::0.091))
-    (HOLD (posedge RN) (posedge CK) (0.152::0.152))
-    (RECOVERY (posedge RN) (posedge CK) (-0.036::-0.036))
-    (WIDTH    (COND RN===1'b1  (posedge CK)) (0.101::0.101))
-    (WIDTH    (COND RN===1'b1  (negedge CK)) (0.103::0.103))
-    (SETUP (posedge D)    (COND RN===1'b1  (posedge CK)) (0.032::0.032))
-    (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.016))
-    (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.007::0.007))
-    (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
   )
 )
 (CELL
@@ -3251,6 +3251,35 @@
   )
 )
 (CELL
+  (CELLTYPE "AOI22_X1")
+  (INSTANCE u_tx/U21)
+  (DELAY
+    (ABSOLUTE
+    (COND (A1==1'b1)&&(A2==1'b0)&&(B1==1'b1)  (IOPATH B2 ZN (0.017::0.023) (0.013::0.014)))
+    (COND (A1==1'b1)&&(B1==1'b0)&&(B2==1'b0)  (IOPATH A2 ZN (0.015::0.021) (0.011::0.012)))
+    (COND (A1==1'b1)&&(B1==1'b1)&&(B2==1'b0)  (IOPATH A2 ZN (0.015::0.021) (0.011::0.012)))
+    (COND (A2==1'b1)&&(B1==1'b0)&&(B2==1'b1)  (IOPATH A1 ZN (0.024::0.033) (0.012::0.013)))
+    (COND (A1==1'b0)&&(A2==1'b1)&&(B2==1'b1)  (IOPATH B1 ZN (0.025::0.030) (0.019::0.021)))
+    (COND (A1==1'b0)&&(A2==1'b0)&&(B2==1'b1)  (IOPATH B1 ZN (0.025::0.030) (0.019::0.021)))
+    (COND (A1==1'b0)&&(A2==1'b1)&&(B1==1'b1)  (IOPATH B2 ZN (0.017::0.023) (0.013::0.014)))
+    (COND (A1==1'b0)&&(A2==1'b0)&&(B1==1'b1)  (IOPATH B2 ZN (0.017::0.023) (0.013::0.014)))
+    (COND (A2==1'b1)&&(B1==1'b1)&&(B2==1'b0)  (IOPATH A1 ZN (0.024::0.033) (0.012::0.013)))
+    (COND (A2==1'b1)&&(B1==1'b0)&&(B2==1'b0)  (IOPATH A1 ZN (0.024::0.033) (0.012::0.013)))
+    (COND (A1==1'b1)&&(A2==1'b0)&&(B2==1'b1)  (IOPATH B1 ZN (0.025::0.030) (0.019::0.021)))
+    (COND (A1==1'b1)&&(B1==1'b0)&&(B2==1'b1)  (IOPATH A2 ZN (0.015::0.021) (0.011::0.012)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_tx/U24)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
+    )
+  )
+)
+(CELL
   (CELLTYPE "DFFR_X1")
   (INSTANCE u_tx/state_reg_1_)
   (DELAY
@@ -3277,35 +3306,6 @@
     (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.023::0.023))
     (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.021::0.021))
     (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.003::0.003))
-  )
-)
-(CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_tx/U24)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "AOI22_X1")
-  (INSTANCE u_tx/U21)
-  (DELAY
-    (ABSOLUTE
-    (COND (A1==1'b1)&&(A2==1'b0)&&(B1==1'b1)  (IOPATH B2 ZN (0.017::0.023) (0.013::0.014)))
-    (COND (A1==1'b1)&&(B1==1'b0)&&(B2==1'b0)  (IOPATH A2 ZN (0.015::0.021) (0.011::0.012)))
-    (COND (A1==1'b1)&&(B1==1'b1)&&(B2==1'b0)  (IOPATH A2 ZN (0.015::0.021) (0.011::0.012)))
-    (COND (A2==1'b1)&&(B1==1'b0)&&(B2==1'b1)  (IOPATH A1 ZN (0.024::0.033) (0.012::0.013)))
-    (COND (A1==1'b0)&&(A2==1'b1)&&(B2==1'b1)  (IOPATH B1 ZN (0.025::0.030) (0.019::0.021)))
-    (COND (A1==1'b0)&&(A2==1'b0)&&(B2==1'b1)  (IOPATH B1 ZN (0.025::0.030) (0.019::0.021)))
-    (COND (A1==1'b0)&&(A2==1'b1)&&(B1==1'b1)  (IOPATH B2 ZN (0.017::0.023) (0.013::0.014)))
-    (COND (A1==1'b0)&&(A2==1'b0)&&(B1==1'b1)  (IOPATH B2 ZN (0.017::0.023) (0.013::0.014)))
-    (COND (A2==1'b1)&&(B1==1'b1)&&(B2==1'b0)  (IOPATH A1 ZN (0.024::0.033) (0.012::0.013)))
-    (COND (A2==1'b1)&&(B1==1'b0)&&(B2==1'b0)  (IOPATH A1 ZN (0.024::0.033) (0.012::0.013)))
-    (COND (A1==1'b1)&&(A2==1'b0)&&(B2==1'b1)  (IOPATH B1 ZN (0.025::0.030) (0.019::0.021)))
-    (COND (A1==1'b1)&&(B1==1'b0)&&(B2==1'b1)  (IOPATH A2 ZN (0.015::0.021) (0.011::0.012)))
-    )
   )
 )
 (CELL
@@ -3338,15 +3338,6 @@
   )
 )
 (CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_tx/U28)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
-    )
-  )
-)
-(CELL
   (CELLTYPE "AOI22_X1")
   (INSTANCE u_tx/U25)
   (DELAY
@@ -3363,6 +3354,15 @@
     (COND (A2==1'b1)&&(B1==1'b0)&&(B2==1'b0)  (IOPATH A1 ZN (0.024::0.033) (0.012::0.013)))
     (COND (A1==1'b1)&&(A2==1'b0)&&(B2==1'b1)  (IOPATH B1 ZN (0.025::0.030) (0.019::0.021)))
     (COND (A1==1'b1)&&(B1==1'b0)&&(B2==1'b1)  (IOPATH A2 ZN (0.015::0.020) (0.011::0.011)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_tx/U28)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
     )
   )
 )
@@ -3516,6 +3516,15 @@
   )
 )
 (CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_tx/U52)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.009) (0.005::0.005))
+    )
+  )
+)
+(CELL
   (CELLTYPE "DFFR_X1")
   (INSTANCE u_tx/data_reg_reg_10_)
   (DELAY
@@ -3545,15 +3554,6 @@
   )
 )
 (CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_tx/U52)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.009) (0.005::0.005))
-    )
-  )
-)
-(CELL
   (CELLTYPE "AOI21_X1")
   (INSTANCE u_tx/U53)
   (DELAY
@@ -3563,26 +3563,6 @@
     (COND (B1==1'b0)&&(B2==1'b0)  (IOPATH A ZN (0.020::0.025) (0.010::0.012)))
     (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.020::0.025) (0.010::0.012)))
     (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.020::0.025) (0.010::0.012)))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "AND2_X1")
-  (INSTANCE u_tx/U54)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.065::0.065) (0.047::0.047))
-    (IOPATH A2 ZN (0.065::0.065) (0.047::0.047))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "AND2_X1")
-  (INSTANCE u_tx/U55)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.020::0.020) (0.016::0.017))
-    (IOPATH A2 ZN (0.024::0.024) (0.026::0.026))
     )
   )
 )
@@ -3613,6 +3593,26 @@
     (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.016))
     (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.007::0.007))
     (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
+  )
+)
+(CELL
+  (CELLTYPE "AND2_X1")
+  (INSTANCE u_tx/U54)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.065::0.065) (0.047::0.047))
+    (IOPATH A2 ZN (0.065::0.065) (0.047::0.047))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "AND2_X1")
+  (INSTANCE u_tx/U55)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.020::0.020) (0.016::0.017))
+    (IOPATH A2 ZN (0.024::0.024) (0.026::0.026))
+    )
   )
 )
 (CELL
@@ -3666,7 +3666,7 @@
 )
 (CELL
   (CELLTYPE "DFFR_X1")
-  (INSTANCE u_tx/data_reg_reg_5_)
+  (INSTANCE u_tx/tx_link_out_reg_8_)
   (DELAY
     (ABSOLUTE
     (IOPATH (posedge CK) Q (0.072::0.072) (0.067::0.067))
@@ -3695,7 +3695,7 @@
 )
 (CELL
   (CELLTYPE "DFFR_X1")
-  (INSTANCE u_tx/tx_link_out_reg_8_)
+  (INSTANCE u_tx/data_reg_reg_5_)
   (DELAY
     (ABSOLUTE
     (IOPATH (posedge CK) Q (0.072::0.072) (0.067::0.067))
@@ -3790,6 +3790,15 @@
   )
 )
 (CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_tx/U32)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
+    )
+  )
+)
+(CELL
   (CELLTYPE "DFFR_X1")
   (INSTANCE u_tx/tx_link_out_reg_3_)
   (DELAY
@@ -3816,15 +3825,6 @@
     (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.019))
     (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.007::0.009))
     (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
-  )
-)
-(CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_tx/U32)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
-    )
   )
 )
 (CELL
@@ -3866,28 +3866,6 @@
   )
 )
 (CELL
-  (CELLTYPE "AOI21_X1")
-  (INSTANCE u_tx/U37)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH B1 ZN (0.015::0.015) (0.011::0.011))
-    (IOPATH B2 ZN (0.026::0.026) (0.011::0.011))
-    (COND (B1==1'b0)&&(B2==1'b0)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
-    (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
-    (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_tx/U38)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
-    )
-  )
-)
-(CELL
   (CELLTYPE "AOI22_X1")
   (INSTANCE u_tx/U33)
   (DELAY
@@ -3904,6 +3882,28 @@
     (COND (A2==1'b1)&&(B1==1'b0)&&(B2==1'b0)  (IOPATH A1 ZN (0.024::0.033) (0.012::0.013)))
     (COND (A1==1'b1)&&(A2==1'b0)&&(B2==1'b1)  (IOPATH B1 ZN (0.025::0.030) (0.019::0.021)))
     (COND (A1==1'b1)&&(B1==1'b0)&&(B2==1'b1)  (IOPATH A2 ZN (0.015::0.020) (0.011::0.011)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_tx/U38)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "AOI21_X1")
+  (INSTANCE u_tx/U37)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH B1 ZN (0.015::0.015) (0.011::0.011))
+    (IOPATH B2 ZN (0.026::0.026) (0.011::0.011))
+    (COND (B1==1'b0)&&(B2==1'b0)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
+    (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
+    (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.025::0.030) (0.010::0.012)))
     )
   )
 )
@@ -4067,16 +4067,6 @@
   )
 )
 (CELL
-  (CELLTYPE "NAND2_X1")
-  (INSTANCE u_tx/U11)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.009::0.009) (0.010::0.010))
-    (IOPATH A2 ZN (0.017::0.017) (0.011::0.011))
-    )
-  )
-)
-(CELL
   (CELLTYPE "DFFR_X1")
   (INSTANCE u_tx/tx_link_out_reg_1_)
   (DELAY
@@ -4103,35 +4093,6 @@
     (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.019))
     (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.007::0.009))
     (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
-  )
-)
-(CELL
-  (CELLTYPE "NAND2_X1")
-  (INSTANCE u_tx/U12)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.016::0.016) (0.012::0.012))
-    (IOPATH A2 ZN (0.009::0.011) (0.008::0.009))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_tx/U14)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "NAND2_X1")
-  (INSTANCE u_tx/U13)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.009::0.010) (0.010::0.010))
-    (IOPATH A2 ZN (0.017::0.017) (0.011::0.011))
-    )
   )
 )
 (CELL
@@ -4164,14 +4125,41 @@
   )
 )
 (CELL
-  (CELLTYPE "XOR2_X1")
-  (INSTANCE u_tx/u_parity_gen/U8)
+  (CELLTYPE "NAND2_X1")
+  (INSTANCE u_tx/U11)
   (DELAY
     (ABSOLUTE
-    (COND (A==1'b1)  (IOPATH B Z (0.019::0.019) (0.012::0.012)))
-    (COND (B==1'b0)  (IOPATH A Z (0.030::0.030) (0.030::0.030)))
-    (COND (B==1'b1)  (IOPATH A Z (0.017::0.017) (0.013::0.013)))
-    (COND (A==1'b0)  (IOPATH B Z (0.029::0.029) (0.032::0.032)))
+    (IOPATH A1 ZN (0.009::0.009) (0.010::0.010))
+    (IOPATH A2 ZN (0.017::0.017) (0.011::0.011))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "NAND2_X1")
+  (INSTANCE u_tx/U12)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.016::0.016) (0.012::0.012))
+    (IOPATH A2 ZN (0.009::0.011) (0.008::0.009))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "NAND2_X1")
+  (INSTANCE u_tx/U13)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.009::0.010) (0.010::0.010))
+    (IOPATH A2 ZN (0.017::0.017) (0.011::0.011))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_tx/U14)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
     )
   )
 )
@@ -4184,6 +4172,18 @@
     (COND (B==1'b0)  (IOPATH A Z (0.036::0.036) (0.034::0.034)))
     (COND (B==1'b1)  (IOPATH A Z (0.024::0.024) (0.017::0.017)))
     (COND (A==1'b0)  (IOPATH B Z (0.036::0.036) (0.035::0.035)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "XOR2_X1")
+  (INSTANCE u_tx/u_parity_gen/U8)
+  (DELAY
+    (ABSOLUTE
+    (COND (A==1'b1)  (IOPATH B Z (0.019::0.019) (0.012::0.012)))
+    (COND (B==1'b0)  (IOPATH A Z (0.030::0.030) (0.030::0.030)))
+    (COND (B==1'b1)  (IOPATH A Z (0.017::0.017) (0.013::0.013)))
+    (COND (A==1'b0)  (IOPATH B Z (0.029::0.029) (0.032::0.032)))
     )
   )
 )
@@ -4368,15 +4368,6 @@
   )
 )
 (CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_tx/U16)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
-    )
-  )
-)
-(CELL
   (CELLTYPE "XOR2_X1")
   (INSTANCE u_tx/u_parity_gen/U17)
   (DELAY
@@ -4385,6 +4376,15 @@
     (COND (B==1'b0)  (IOPATH A Z (0.037::0.037) (0.034::0.034)))
     (COND (B==1'b1)  (IOPATH A Z (0.025::0.025) (0.017::0.017)))
     (COND (A==1'b0)  (IOPATH B Z (0.037::0.037) (0.035::0.035)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_tx/U16)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.010) (0.005::0.005))
     )
   )
 )
@@ -4659,16 +4659,6 @@
   )
 )
 (CELL
-  (CELLTYPE "NAND2_X1")
-  (INSTANCE u_rx/U42)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.010::0.010) (0.011::0.011))
-    (IOPATH A2 ZN (0.013::0.013) (0.011::0.011))
-    )
-  )
-)
-(CELL
   (CELLTYPE "OAI21_X1")
   (INSTANCE u_rx/U41)
   (DELAY
@@ -4696,6 +4686,16 @@
   )
 )
 (CELL
+  (CELLTYPE "NAND2_X1")
+  (INSTANCE u_rx/U42)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.010::0.010) (0.011::0.011))
+    (IOPATH A2 ZN (0.013::0.013) (0.011::0.011))
+    )
+  )
+)
+(CELL
   (CELLTYPE "OAI21_X1")
   (INSTANCE u_rx/U43)
   (DELAY
@@ -4709,16 +4709,12 @@
   )
 )
 (CELL
-  (CELLTYPE "MUX2_X1")
-  (INSTANCE u_rx/U5)
+  (CELLTYPE "NAND2_X1")
+  (INSTANCE u_rx/U44)
   (DELAY
     (ABSOLUTE
-    (COND (A==1'b1)&&(B==1'b0)  (IOPATH S Z (0.041::0.041) (0.034::0.034)))
-    (COND (B==1'b0)&&(S==1'b0)  (IOPATH A Z (0.023::0.023) (0.029::0.029)))
-    (COND (A==1'b1)&&(S==1'b1)  (IOPATH B Z (0.024::0.024) (0.031::0.031)))
-    (COND (A==1'b0)&&(S==1'b1)  (IOPATH B Z (0.024::0.024) (0.031::0.031)))
-    (COND (A==1'b0)&&(B==1'b1)  (IOPATH S Z (0.026::0.027) (0.038::0.038)))
-    (COND (B==1'b1)&&(S==1'b0)  (IOPATH A Z (0.023::0.023) (0.029::0.029)))
+    (IOPATH A1 ZN (0.010::0.010) (0.011::0.011))
+    (IOPATH A2 ZN (0.013::0.013) (0.011::0.011))
     )
   )
 )
@@ -4746,12 +4742,16 @@
   )
 )
 (CELL
-  (CELLTYPE "NAND2_X1")
-  (INSTANCE u_rx/U44)
+  (CELLTYPE "MUX2_X1")
+  (INSTANCE u_rx/U5)
   (DELAY
     (ABSOLUTE
-    (IOPATH A1 ZN (0.010::0.010) (0.011::0.011))
-    (IOPATH A2 ZN (0.013::0.013) (0.011::0.011))
+    (COND (A==1'b1)&&(B==1'b0)  (IOPATH S Z (0.041::0.041) (0.034::0.034)))
+    (COND (B==1'b0)&&(S==1'b0)  (IOPATH A Z (0.023::0.023) (0.029::0.029)))
+    (COND (A==1'b1)&&(S==1'b1)  (IOPATH B Z (0.024::0.024) (0.031::0.031)))
+    (COND (A==1'b0)&&(S==1'b1)  (IOPATH B Z (0.024::0.024) (0.031::0.031)))
+    (COND (A==1'b0)&&(B==1'b1)  (IOPATH S Z (0.026::0.027) (0.038::0.038)))
+    (COND (B==1'b1)&&(S==1'b0)  (IOPATH A Z (0.023::0.023) (0.029::0.029)))
     )
   )
 )
@@ -4763,6 +4763,19 @@
     (IOPATH A1 ZN (0.019::0.019) (0.036::0.036))
     (IOPATH A2 ZN (0.020::0.020) (0.041::0.041))
     (IOPATH A3 ZN (0.021::0.021) (0.043::0.043))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "OAI21_X1")
+  (INSTANCE u_rx/U8)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH B1 ZN (0.013::0.013) (0.009::0.009))
+    (IOPATH B2 ZN (0.024::0.024) (0.015::0.015))
+    (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.014::0.015) (0.009::0.013)))
+    (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.014::0.015) (0.009::0.013)))
+    (COND (B1==1'b1)&&(B2==1'b1)  (IOPATH A ZN (0.014::0.015) (0.009::0.013)))
     )
   )
 )
@@ -4785,15 +4798,11 @@
   )
 )
 (CELL
-  (CELLTYPE "OAI21_X1")
-  (INSTANCE u_rx/U8)
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_rx/U48)
   (DELAY
     (ABSOLUTE
-    (IOPATH B1 ZN (0.013::0.013) (0.009::0.009))
-    (IOPATH B2 ZN (0.024::0.024) (0.015::0.015))
-    (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.014::0.015) (0.009::0.013)))
-    (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.014::0.015) (0.009::0.013)))
-    (COND (B1==1'b1)&&(B2==1'b1)  (IOPATH A ZN (0.014::0.015) (0.009::0.013)))
+    (IOPATH A ZN (0.010::0.010) (0.007::0.007))
     )
   )
 )
@@ -4808,15 +4817,6 @@
     (COND (A==1'b0)&&(S==1'b1)  (IOPATH B Z (0.024::0.024) (0.031::0.031)))
     (COND (A==1'b0)&&(B==1'b1)  (IOPATH S Z (0.026::0.027) (0.038::0.038)))
     (COND (B==1'b1)&&(S==1'b0)  (IOPATH A Z (0.023::0.023) (0.029::0.029)))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_rx/U48)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.010::0.010) (0.007::0.007))
     )
   )
 )
@@ -4871,6 +4871,17 @@
   )
 )
 (CELL
+  (CELLTYPE "NOR3_X1")
+  (INSTANCE u_rx/U21)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.017::0.017) (0.006::0.006))
+    (IOPATH A2 ZN (0.022::0.022) (0.007::0.007))
+    (IOPATH A3 ZN (0.025::0.025) (0.007::0.007))
+    )
+  )
+)
+(CELL
   (CELLTYPE "DFFR_X1")
   (INSTANCE u_rx/rx_data_reg_2_)
   (DELAY
@@ -4912,12 +4923,23 @@
 )
 (CELL
   (CELLTYPE "NOR3_X1")
-  (INSTANCE u_rx/U21)
+  (INSTANCE u_rx/U23)
   (DELAY
     (ABSOLUTE
-    (IOPATH A1 ZN (0.017::0.017) (0.006::0.006))
+    (IOPATH A1 ZN (0.019::0.019) (0.006::0.006))
     (IOPATH A2 ZN (0.022::0.022) (0.007::0.007))
-    (IOPATH A3 ZN (0.025::0.025) (0.007::0.007))
+    (IOPATH A3 ZN (0.024::0.024) (0.007::0.007))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "NAND3_X1")
+  (INSTANCE u_rx/U24)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.012::0.012) (0.016::0.016))
+    (IOPATH A2 ZN (0.013::0.013) (0.021::0.021))
+    (IOPATH A3 ZN (0.014::0.014) (0.019::0.019))
     )
   )
 )
@@ -4951,28 +4973,6 @@
   )
 )
 (CELL
-  (CELLTYPE "NOR3_X1")
-  (INSTANCE u_rx/U23)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.019::0.019) (0.006::0.006))
-    (IOPATH A2 ZN (0.022::0.022) (0.007::0.007))
-    (IOPATH A3 ZN (0.024::0.024) (0.007::0.007))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "NAND3_X1")
-  (INSTANCE u_rx/U24)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.012::0.012) (0.016::0.016))
-    (IOPATH A2 ZN (0.013::0.013) (0.021::0.021))
-    (IOPATH A3 ZN (0.014::0.014) (0.019::0.019))
-    )
-  )
-)
-(CELL
   (CELLTYPE "AND3_X1")
   (INSTANCE u_rx/U25)
   (DELAY
@@ -4980,18 +4980,6 @@
     (IOPATH A1 ZN (0.025::0.025) (0.017::0.017))
     (IOPATH A2 ZN (0.027::0.027) (0.019::0.019))
     (IOPATH A3 ZN (0.028::0.028) (0.020::0.020))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "NOR4_X1")
-  (INSTANCE u_rx/U27)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.025::0.025) (0.007::0.007))
-    (IOPATH A2 ZN (0.032::0.032) (0.007::0.007))
-    (IOPATH A3 ZN (0.037::0.037) (0.008::0.008))
-    (IOPATH A4 ZN (0.039::0.039) (0.008::0.008))
     )
   )
 )
@@ -5008,13 +4996,14 @@
   )
 )
 (CELL
-  (CELLTYPE "NOR3_X1")
-  (INSTANCE u_rx/U29)
+  (CELLTYPE "NOR4_X1")
+  (INSTANCE u_rx/U27)
   (DELAY
     (ABSOLUTE
-    (IOPATH A1 ZN (0.018::0.019) (0.006::0.006))
-    (IOPATH A2 ZN (0.021::0.021) (0.007::0.007))
-    (IOPATH A3 ZN (0.023::0.023) (0.008::0.008))
+    (IOPATH A1 ZN (0.025::0.025) (0.007::0.007))
+    (IOPATH A2 ZN (0.032::0.032) (0.007::0.007))
+    (IOPATH A3 ZN (0.037::0.037) (0.008::0.008))
+    (IOPATH A4 ZN (0.039::0.039) (0.008::0.008))
     )
   )
 )
@@ -5027,6 +5016,17 @@
     (COND (B==1'b0)  (IOPATH A ZN (0.014::0.014) (0.009::0.009)))
     (COND (B==1'b1)  (IOPATH A ZN (0.023::0.023) (0.022::0.022)))
     (COND (A==1'b0)  (IOPATH B ZN (0.018::0.018) (0.013::0.014)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "NOR3_X1")
+  (INSTANCE u_rx/U29)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.018::0.019) (0.006::0.006))
+    (IOPATH A2 ZN (0.021::0.021) (0.007::0.007))
+    (IOPATH A3 ZN (0.023::0.023) (0.008::0.008))
     )
   )
 )
@@ -5184,17 +5184,6 @@
   )
 )
 (CELL
-  (CELLTYPE "NAND3_X1")
-  (INSTANCE u_rx/U30)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.008::0.008) (0.011::0.011))
-    (IOPATH A2 ZN (0.010::0.010) (0.013::0.013))
-    (IOPATH A3 ZN (0.011::0.011) (0.014::0.014))
-    )
-  )
-)
-(CELL
   (CELLTYPE "DFFR_X1")
   (INSTANCE u_rx/rx_data_reg_3_)
   (DELAY
@@ -5221,38 +5210,6 @@
     (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.019))
     (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.007::0.009))
     (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
-  )
-)
-(CELL
-  (CELLTYPE "NAND2_X1")
-  (INSTANCE u_rx/U32)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.010::0.010) (0.011::0.011))
-    (IOPATH A2 ZN (0.013::0.013) (0.011::0.011))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "INV_X1")
-  (INSTANCE u_rx/U33)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A ZN (0.007::0.007) (0.005::0.005))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "OAI21_X1")
-  (INSTANCE u_rx/U31)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH B1 ZN (0.025::0.025) (0.011::0.011))
-    (IOPATH B2 ZN (0.015::0.015) (0.010::0.010))
-    (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
-    (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
-    (COND (B1==1'b1)&&(B2==1'b1)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
-    )
   )
 )
 (CELL
@@ -5285,6 +5242,49 @@
   )
 )
 (CELL
+  (CELLTYPE "NAND3_X1")
+  (INSTANCE u_rx/U30)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.008::0.008) (0.011::0.011))
+    (IOPATH A2 ZN (0.010::0.010) (0.013::0.013))
+    (IOPATH A3 ZN (0.011::0.011) (0.014::0.014))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "OAI21_X1")
+  (INSTANCE u_rx/U31)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH B1 ZN (0.025::0.025) (0.011::0.011))
+    (IOPATH B2 ZN (0.015::0.015) (0.010::0.010))
+    (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
+    (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
+    (COND (B1==1'b1)&&(B2==1'b1)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "NAND2_X1")
+  (INSTANCE u_rx/U32)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.010::0.010) (0.011::0.011))
+    (IOPATH A2 ZN (0.013::0.013) (0.011::0.011))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE u_rx/U33)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.007::0.007) (0.005::0.005))
+    )
+  )
+)
+(CELL
   (CELLTYPE "NAND2_X1")
   (INSTANCE u_rx/U35)
   (DELAY
@@ -5304,6 +5304,16 @@
   )
 )
 (CELL
+  (CELLTYPE "NAND2_X1")
+  (INSTANCE u_rx/U38)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.010::0.010) (0.011::0.011))
+    (IOPATH A2 ZN (0.013::0.013) (0.011::0.011))
+    )
+  )
+)
+(CELL
   (CELLTYPE "OAI21_X1")
   (INSTANCE u_rx/U34)
   (DELAY
@@ -5313,16 +5323,6 @@
     (COND (B1==1'b1)&&(B2==1'b0)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
     (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
     (COND (B1==1'b1)&&(B2==1'b1)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "NAND2_X1")
-  (INSTANCE u_rx/U38)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.010::0.010) (0.011::0.011))
-    (IOPATH A2 ZN (0.013::0.013) (0.011::0.011))
     )
   )
 )
@@ -5350,64 +5350,6 @@
     (COND (B1==1'b0)&&(B2==1'b1)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
     (COND (B1==1'b1)&&(B2==1'b1)  (IOPATH A ZN (0.011::0.012) (0.009::0.012)))
     )
-  )
-)
-(CELL
-  (CELLTYPE "DFFR_X1")
-  (INSTANCE u_rx/rx_data_reg_6_)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH (posedge CK) Q (0.074::0.074) (0.068::0.068))
-    (IOPATH (posedge CK) QN (0.046::0.046) (0.041::0.041))
-    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.034::0.034)))
-    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.112::0.112) ()))
-    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.034::0.034)))
-    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.064::0.064) ()))
-    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.034::0.034)))
-    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.112::0.112) ()))
-    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.034::0.034)))
-    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.064::0.064) ()))
-    )
-  )
-  (TIMINGCHECK
-    (WIDTH (negedge RN) (0.091::0.091))
-    (HOLD (posedge RN) (posedge CK) (0.152::0.152))
-    (RECOVERY (posedge RN) (posedge CK) (-0.036::-0.036))
-    (WIDTH    (COND RN===1'b1  (posedge CK)) (0.101::0.101))
-    (WIDTH    (COND RN===1'b1  (negedge CK)) (0.103::0.103))
-    (SETUP (posedge D)    (COND RN===1'b1  (posedge CK)) (0.032::0.032))
-    (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.017))
-    (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.007::0.007))
-    (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
-  )
-)
-(CELL
-  (CELLTYPE "DFFR_X1")
-  (INSTANCE u_rx/rx_valid_reg)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH (posedge CK) Q (0.072::0.072) (0.067::0.067))
-    (IOPATH (posedge CK) QN (0.046::0.046) (0.041::0.041))
-    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.025::0.025)))
-    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.107::0.107) ()))
-    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.025::0.025)))
-    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.057::0.057) ()))
-    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.025::0.025)))
-    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.107::0.107) ()))
-    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.025::0.025)))
-    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.057::0.057) ()))
-    )
-  )
-  (TIMINGCHECK
-    (WIDTH (negedge RN) (0.079::0.079))
-    (HOLD (posedge RN) (posedge CK) (0.118::0.118))
-    (RECOVERY (posedge RN) (posedge CK) (-0.039::-0.039))
-    (WIDTH    (COND RN===1'b1  (posedge CK)) (0.101::0.101))
-    (WIDTH    (COND RN===1'b1  (negedge CK)) (0.103::0.103))
-    (SETUP (posedge D)    (COND RN===1'b1  (posedge CK)) (0.032::0.032))
-    (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.018))
-    (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.008::0.009))
-    (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
   )
 )
 (CELL
@@ -5440,21 +5382,41 @@
   )
 )
 (CELL
+  (CELLTYPE "DFFR_X1")
+  (INSTANCE u_rx/rx_data_reg_6_)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH (posedge CK) Q (0.074::0.074) (0.068::0.068))
+    (IOPATH (posedge CK) QN (0.046::0.046) (0.041::0.041))
+    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.034::0.034)))
+    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.112::0.112) ()))
+    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.034::0.034)))
+    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.064::0.064) ()))
+    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.034::0.034)))
+    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.112::0.112) ()))
+    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.034::0.034)))
+    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.064::0.064) ()))
+    )
+  )
+  (TIMINGCHECK
+    (WIDTH (negedge RN) (0.091::0.091))
+    (HOLD (posedge RN) (posedge CK) (0.152::0.152))
+    (RECOVERY (posedge RN) (posedge CK) (-0.036::-0.036))
+    (WIDTH    (COND RN===1'b1  (posedge CK)) (0.101::0.101))
+    (WIDTH    (COND RN===1'b1  (negedge CK)) (0.103::0.103))
+    (SETUP (posedge D)    (COND RN===1'b1  (posedge CK)) (0.032::0.032))
+    (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.017))
+    (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.007::0.007))
+    (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
+  )
+)
+(CELL
   (CELLTYPE "NOR2_X1")
   (INSTANCE u_rx/U10)
   (DELAY
     (ABSOLUTE
     (IOPATH A1 ZN (0.024::0.024) (0.003::0.003))
     (IOPATH A2 ZN (0.017::0.017) (0.007::0.007))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "BUF_X1")
-  (INSTANCE u_rx/U13)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A Z (0.049::0.049) (0.042::0.042))
     )
   )
 )
@@ -5468,15 +5430,32 @@
   )
 )
 (CELL
-  (CELLTYPE "XOR2_X1")
-  (INSTANCE u_rx/u_parity_gen/U8)
+  (CELLTYPE "DFFR_X1")
+  (INSTANCE u_rx/rx_valid_reg)
   (DELAY
     (ABSOLUTE
-    (COND (A==1'b1)  (IOPATH B Z (0.019::0.019) (0.012::0.012)))
-    (COND (B==1'b0)  (IOPATH A Z (0.028::0.028) (0.028::0.028)))
-    (COND (B==1'b1)  (IOPATH A Z (0.015::0.015) (0.010::0.010)))
-    (COND (A==1'b0)  (IOPATH B Z (0.029::0.029) (0.031::0.032)))
+    (IOPATH (posedge CK) Q (0.072::0.072) (0.067::0.067))
+    (IOPATH (posedge CK) QN (0.046::0.046) (0.041::0.041))
+    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.025::0.025)))
+    (COND (CK==1'b1)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.107::0.107) ()))
+    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) Q () (0.025::0.025)))
+    (COND (CK==1'b0)&&(D==1'b0)  (IOPATH (negedge RN) QN (0.057::0.057) ()))
+    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.025::0.025)))
+    (COND (CK==1'b1)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.107::0.107) ()))
+    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) Q () (0.025::0.025)))
+    (COND (CK==1'b0)&&(D==1'b1)  (IOPATH (negedge RN) QN (0.057::0.057) ()))
     )
+  )
+  (TIMINGCHECK
+    (WIDTH (negedge RN) (0.079::0.079))
+    (HOLD (posedge RN) (posedge CK) (0.118::0.118))
+    (RECOVERY (posedge RN) (posedge CK) (-0.039::-0.039))
+    (WIDTH    (COND RN===1'b1  (posedge CK)) (0.101::0.101))
+    (WIDTH    (COND RN===1'b1  (negedge CK)) (0.103::0.103))
+    (SETUP (posedge D)    (COND RN===1'b1  (posedge CK)) (0.032::0.032))
+    (SETUP (negedge D)    (COND RN===1'b1  (posedge CK)) (0.016::0.018))
+    (HOLD (posedge D)    (COND RN===1'b1  (posedge CK)) (0.008::0.009))
+    (HOLD (negedge D)    (COND RN===1'b1  (posedge CK)) (0.005::0.005))
   )
 )
 (CELL
@@ -5489,14 +5468,11 @@
   )
 )
 (CELL
-  (CELLTYPE "XOR2_X1")
-  (INSTANCE u_rx/u_parity_gen/U9)
+  (CELLTYPE "BUF_X1")
+  (INSTANCE u_rx/U13)
   (DELAY
     (ABSOLUTE
-    (COND (A==1'b1)  (IOPATH B Z (0.018::0.018) (0.012::0.012)))
-    (COND (B==1'b0)  (IOPATH A Z (0.029::0.029) (0.028::0.028)))
-    (COND (B==1'b1)  (IOPATH A Z (0.016::0.016) (0.011::0.011)))
-    (COND (A==1'b0)  (IOPATH B Z (0.028::0.028) (0.031::0.031)))
+    (IOPATH A Z (0.049::0.049) (0.042::0.042))
     )
   )
 )
@@ -5514,6 +5490,18 @@
 )
 (CELL
   (CELLTYPE "XOR2_X1")
+  (INSTANCE u_rx/u_parity_gen/U8)
+  (DELAY
+    (ABSOLUTE
+    (COND (A==1'b1)  (IOPATH B Z (0.019::0.019) (0.012::0.012)))
+    (COND (B==1'b0)  (IOPATH A Z (0.028::0.028) (0.028::0.028)))
+    (COND (B==1'b1)  (IOPATH A Z (0.015::0.015) (0.010::0.010)))
+    (COND (A==1'b0)  (IOPATH B Z (0.029::0.029) (0.031::0.032)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "XOR2_X1")
   (INSTANCE u_rx/u_parity_gen/U18)
   (DELAY
     (ABSOLUTE
@@ -5521,6 +5509,18 @@
     (COND (B==1'b0)  (IOPATH A Z (0.035::0.035) (0.031::0.031)))
     (COND (B==1'b1)  (IOPATH A Z (0.022::0.022) (0.014::0.014)))
     (COND (A==1'b0)  (IOPATH B Z (0.034::0.034) (0.034::0.034)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "XOR2_X1")
+  (INSTANCE u_rx/u_parity_gen/U9)
+  (DELAY
+    (ABSOLUTE
+    (COND (A==1'b1)  (IOPATH B Z (0.018::0.018) (0.012::0.012)))
+    (COND (B==1'b0)  (IOPATH A Z (0.029::0.029) (0.028::0.028)))
+    (COND (B==1'b1)  (IOPATH A Z (0.016::0.016) (0.011::0.011)))
+    (COND (A==1'b0)  (IOPATH B Z (0.028::0.028) (0.031::0.031)))
     )
   )
 )
@@ -5687,18 +5687,6 @@
 )
 (CELL
   (CELLTYPE "XOR2_X1")
-  (INSTANCE u_rx/u_parity_gen/U6)
-  (DELAY
-    (ABSOLUTE
-    (COND (A==1'b1)  (IOPATH B Z (0.019::0.020) (0.013::0.013)))
-    (COND (B==1'b0)  (IOPATH A Z (0.030::0.030) (0.031::0.031)))
-    (COND (B==1'b1)  (IOPATH A Z (0.018::0.018) (0.013::0.014)))
-    (COND (A==1'b0)  (IOPATH B Z (0.029::0.030) (0.032::0.032)))
-    )
-  )
-)
-(CELL
-  (CELLTYPE "XOR2_X1")
   (INSTANCE u_rx/u_parity_gen/U16)
   (DELAY
     (ABSOLUTE
@@ -5706,6 +5694,18 @@
     (COND (B==1'b0)  (IOPATH A Z (0.029::0.029) (0.028::0.028)))
     (COND (B==1'b1)  (IOPATH A Z (0.016::0.016) (0.011::0.011)))
     (COND (A==1'b0)  (IOPATH B Z (0.029::0.030) (0.033::0.034)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "XOR2_X1")
+  (INSTANCE u_rx/u_parity_gen/U6)
+  (DELAY
+    (ABSOLUTE
+    (COND (A==1'b1)  (IOPATH B Z (0.019::0.020) (0.013::0.013)))
+    (COND (B==1'b0)  (IOPATH A Z (0.030::0.030) (0.031::0.031)))
+    (COND (B==1'b1)  (IOPATH A Z (0.018::0.018) (0.013::0.014)))
+    (COND (A==1'b0)  (IOPATH B Z (0.029::0.030) (0.032::0.032)))
     )
   )
 )
@@ -5722,18 +5722,6 @@
   )
 )
 (CELL
-  (CELLTYPE "NAND4_X1")
-  (INSTANCE u_rx/U15)
-  (DELAY
-    (ABSOLUTE
-    (IOPATH A1 ZN (0.013::0.014) (0.022::0.023))
-    (IOPATH A2 ZN (0.014::0.016) (0.025::0.025))
-    (IOPATH A3 ZN (0.015::0.017) (0.026::0.026))
-    (IOPATH A4 ZN (0.016::0.017) (0.026::0.026))
-    )
-  )
-)
-(CELL
   (CELLTYPE "XOR2_X1")
   (INSTANCE u_rx/u_parity_gen/U17)
   (DELAY
@@ -5742,6 +5730,18 @@
     (COND (B==1'b0)  (IOPATH A Z (0.036::0.036) (0.031::0.031)))
     (COND (B==1'b1)  (IOPATH A Z (0.023::0.023) (0.015::0.015)))
     (COND (A==1'b0)  (IOPATH B Z (0.035::0.035) (0.034::0.034)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "NAND4_X1")
+  (INSTANCE u_rx/U15)
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A1 ZN (0.013::0.014) (0.022::0.023))
+    (IOPATH A2 ZN (0.014::0.016) (0.025::0.025))
+    (IOPATH A3 ZN (0.015::0.017) (0.026::0.026))
+    (IOPATH A4 ZN (0.016::0.017) (0.026::0.026))
     )
   )
 )

@@ -1,0 +1,42 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Wed Aug 22 15:21:12 2018
+****************************************
+
+
+
+   min_delay/hold ('clk' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   u_tx/data_reg_reg_1_/D                                     0.00  (VIOLATED: increase significant digits)
+   u_tx/data_reg_reg_5_/D                                     0.00  (VIOLATED: increase significant digits)
+   u_tx/data_reg_reg_6_/D                                     0.00  (VIOLATED: increase significant digits)
+   u_tx/data_reg_reg_0_/D                                     0.00  (VIOLATED: increase significant digits)
+
+
+   max_capacitance
+
+                             Required        Actual
+   Pin                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   u_tx/U32/ZN                 24.60          25.82          -1.21  (VIOLATED)
+   u_tx/U36/ZN                 24.60          25.56          -0.96  (VIOLATED)
+   u_tx/U26/ZN                 24.60          25.36          -0.76  (VIOLATED)
+   u_tx/U24/ZN                 24.60          25.34          -0.74  (VIOLATED)
+   u_tx/U34/ZN                 24.60          25.34          -0.74  (VIOLATED)
+
+
+   max_area
+
+                             Required        Actual
+   Design                       Area           Area          Slack
+   -----------------------------------------------------------------
+   transceiver_top              0.00         472.68        -472.68  (VIOLATED)
+
+
+1

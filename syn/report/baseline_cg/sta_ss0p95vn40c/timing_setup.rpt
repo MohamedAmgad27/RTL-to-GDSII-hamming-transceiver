@@ -2,13 +2,454 @@
 Report : timing
 	-path_type full
 	-delay_type max
-	-slack_lesser_than 0.0000
+	-input_pins
+	-nets
+	-slack_lesser_than 100.0000
 	-max_paths 10
+	-transition_time
+	-capacitance
 Design : transceiver_top
 Version: G-2012.06-SP2
-Date   : Wed Aug 22 14:44:58 2018
+Date   : Wed Aug 22 15:07:13 2018
 ****************************************
 
-No paths with slack less than 0.000000.
+
+  Startpoint: tx_start (input port clocked by clk)
+  Endpoint: u_tx/clk_gate_data_reg_reg/latch
+               (negative level-sensitive latch clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                  Fanout    Cap      Trans       Incr       Path
+  --------------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                    0.1000     0.0000     0.0000
+  clock network delay (ideal)                                                         0.0000     0.0000
+  input external delay                                                                0.8000     0.8000 r
+  tx_start (in)                                                            0.0037     0.0013     0.8013 r
+  tx_start (net)                                            2   2.4040 
+  u_tx/tx_start (tx)                                                       0.0000     0.0000     0.8013 r
+  u_tx/tx_start (net) 
+  u_tx/U5/A1 (AND2_X1)                                                     0.0037     0.0085     0.8099 r
+  u_tx/U5/ZN (AND2_X1)                                                     0.0486     0.0778     0.8877 r
+  u_tx/next_state[0] (net)                                 14  27.5225 
+  u_tx/clk_gate_data_reg_reg/EN (SNPS_CLOCK_GATE_HIGH_tx)                  0.0000     0.0000     0.8877 r
+  u_tx/clk_gate_data_reg_reg/EN (net) 
+  u_tx/clk_gate_data_reg_reg/latch/D (DLL_X1)                              0.0486     0.0146     0.9023 r
+  data arrival time                                                                              0.9023
+
+  clock clk (fall edge)                                                    0.1000     2.0000     2.0000
+  clock network delay (ideal)                                                         0.0000     2.0000
+  clock uncertainty                                                                  -0.2500     1.7500
+  u_tx/clk_gate_data_reg_reg/latch/GN (DLL_X1)                                                   1.7500 f
+  time borrowed from endpoint                                                         0.0000     1.7500
+  data required time                                                                             1.7500
+  --------------------------------------------------------------------------------------------------------
+  data required time                                                                             1.7500
+  data arrival time                                                                             -0.9023
+  --------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.8477
+
+  Time Borrowing Information
+  ------------------------------------------------------------------------------------------------
+  clk nominal pulse width                                                             2.0000 
+  library setup time                                                                 -0.0471 
+  ------------------------------------------------------------------------------------------------
+  max time borrow                                                                     1.9529 
+  actual time borrow                                                                  0.0000 
+  ------------------------------------------------------------------------------------------------
+
+
+  Startpoint: u_rx/state_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_rx/clk_gate_rx_data_reg/latch
+               (negative level-sensitive latch clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                 Fanout    Cap      Trans       Incr       Path
+  -------------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                   0.1000     0.0000     0.0000
+  clock network delay (ideal)                                                        0.0000     0.0000
+  u_rx/state_reg_0_/CK (DFFR_X1)                                          0.1000     0.0000     0.0000 r
+  u_rx/state_reg_0_/Q (DFFR_X1)                                           0.0102     0.1290     0.1290 r
+  u_rx/state[0] (net)                                      2   3.7146 
+  u_rx/U9/A1 (NAND2_X1)                                                   0.0102     0.0131     0.1421 r
+  u_rx/U9/ZN (NAND2_X1)                                                   0.0094     0.0183     0.1603 f
+  u_rx/n19 (net)                                           2   3.5516 
+  u_rx/U3/A (INV_X1)                                                      0.0094     0.0127     0.1731 f
+  u_rx/U3/ZN (INV_X1)                                                     0.0074     0.0153     0.1884 r
+  u_rx/n2 (net)                                            2   3.0866 
+  u_rx/clk_gate_rx_data_reg/EN (SNPS_CLOCK_GATE_HIGH_rx)                  0.0000     0.0000     0.1884 r
+  u_rx/clk_gate_rx_data_reg/EN (net) 
+  u_rx/clk_gate_rx_data_reg/latch/D (DLL_X1)                              0.0074     0.0083     0.1967 r
+  data arrival time                                                                             0.1967
+
+  clock clk (fall edge)                                                   0.1000     2.0000     2.0000
+  clock network delay (ideal)                                                        0.0000     2.0000
+  clock uncertainty                                                                 -0.2500     1.7500
+  u_rx/clk_gate_rx_data_reg/latch/GN (DLL_X1)                                                   1.7500 f
+  time borrowed from endpoint                                                        0.0000     1.7500
+  data required time                                                                            1.7500
+  -------------------------------------------------------------------------------------------------------
+  data required time                                                                            1.7500
+  data arrival time                                                                            -0.1967
+  -------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                   1.5533
+
+  Time Borrowing Information
+  -----------------------------------------------------------------------------------------------
+  clk nominal pulse width                                                            2.0000 
+  library setup time                                                                -0.0379 
+  -----------------------------------------------------------------------------------------------
+  max time borrow                                                                    1.9621 
+  actual time borrow                                                                 0.0000 
+  -----------------------------------------------------------------------------------------------
+
+
+  Startpoint: u_tx/clk_gate_data_reg_reg/latch
+               (negative level-sensitive latch clocked by clk)
+  Endpoint: u_tx/clk_gate_data_reg_reg/main_gate
+               (rising clock gating-check end-point clocked by clk)
+  Path Group: **clock_gating_default**
+  Path Type: max
+
+  Point                                            Fanout    Cap      Trans       Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock clk (fall edge)                                              0.1000     2.0000     2.0000
+  clock network delay (ideal)                                                   0.0000     2.0000
+  u_tx/clk_gate_data_reg_reg/latch/GN (DLL_X1)                       0.1000     0.0000     2.0000 f
+  u_tx/clk_gate_data_reg_reg/latch/Q (DLL_X1)                        0.0072     0.1084     2.1084 f
+  u_tx/clk_gate_data_reg_reg/net79 (net)              1   1.1357 
+  u_tx/clk_gate_data_reg_reg/main_gate/A1 (AND2_X1)                  0.0072     0.0071     2.1155 f
+  data arrival time                                                                        2.1155
+
+  clock clk (rise edge)                                              0.1000     4.0000     4.0000
+  clock network delay (ideal)                                                   0.0000     4.0000
+  clock uncertainty                                                            -0.2500     3.7500
+  u_tx/clk_gate_data_reg_reg/main_gate/A2 (AND2_X1)                                        3.7500 r
+  clock gating setup time                                                       0.0000     3.7500
+  data required time                                                                       3.7500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       3.7500
+  data arrival time                                                                       -2.1155
+  --------------------------------------------------------------------------------------------------
+  slack (MET)                                                                              1.6345
+
+
+  Startpoint: u_rx/clk_gate_rx_data_reg/latch
+               (negative level-sensitive latch clocked by clk)
+  Endpoint: u_rx/clk_gate_rx_data_reg/main_gate
+               (rising clock gating-check end-point clocked by clk)
+  Path Group: **clock_gating_default**
+  Path Type: max
+
+  Point                                           Fanout    Cap      Trans       Incr       Path
+  -------------------------------------------------------------------------------------------------
+  clock clk (fall edge)                                             0.1000     2.0000     2.0000
+  clock network delay (ideal)                                                  0.0000     2.0000
+  u_rx/clk_gate_rx_data_reg/latch/GN (DLL_X1)                       0.1000     0.0000     2.0000 f
+  u_rx/clk_gate_rx_data_reg/latch/Q (DLL_X1)                        0.0072     0.1084     2.1084 f
+  u_rx/clk_gate_rx_data_reg/net64 (net)              1   1.1357 
+  u_rx/clk_gate_rx_data_reg/main_gate/A1 (AND2_X1)                  0.0072     0.0071     2.1155 f
+  data arrival time                                                                       2.1155
+
+  clock clk (rise edge)                                             0.1000     4.0000     4.0000
+  clock network delay (ideal)                                                  0.0000     4.0000
+  clock uncertainty                                                           -0.2500     3.7500
+  u_rx/clk_gate_rx_data_reg/main_gate/A2 (AND2_X1)                                        3.7500 r
+  clock gating setup time                                                      0.0000     3.7500
+  data required time                                                                      3.7500
+  -------------------------------------------------------------------------------------------------
+  data required time                                                                      3.7500
+  data arrival time                                                                      -2.1155
+  -------------------------------------------------------------------------------------------------
+  slack (MET)                                                                             1.6345
+
+
+  Startpoint: rx_link_in[6]
+               (input port clocked by clk)
+  Endpoint: u_rx/rx_valid_reg
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                     Fanout    Cap      Trans       Incr       Path
+  -------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                       0.1000     0.0000     0.0000
+  clock network delay (ideal)                                            0.0000     0.0000
+  input external delay                                                   0.8000     0.8000 r
+  rx_link_in[6] (in)                                          0.0061     0.0047     0.8047 r
+  rx_link_in[6] (net)                          4   8.6296 
+  u_rx/rx_link_in[6] (rx)                                     0.0000     0.0000     0.8047 r
+  u_rx/rx_link_in[6] (net) 
+  u_rx/u_parity_gen/data[2] (parity_gen_1)                    0.0000     0.0000     0.8047 r
+  u_rx/u_parity_gen/data[2] (net) 
+  u_rx/u_parity_gen/U17/A (XOR2_X1)                           0.0061     0.0214     0.8261 r
+  u_rx/u_parity_gen/U17/Z (XOR2_X1)                           0.0263     0.0530     0.8791 r
+  u_rx/u_parity_gen/n18 (net)                  2   5.3662 
+  u_rx/u_parity_gen/U1/B (XNOR2_X1)                           0.0263     0.0199     0.8990 r
+  u_rx/u_parity_gen/U1/ZN (XNOR2_X1)                          0.0245     0.0520     0.9510 r
+  u_rx/u_parity_gen/n26 (net)                  2   5.2767 
+  u_rx/u_parity_gen/U4/B (XOR2_X1)                            0.0245     0.0186     0.9696 r
+  u_rx/u_parity_gen/U4/Z (XOR2_X1)                            0.0172     0.0510     1.0206 r
+  u_rx/u_parity_gen/n27 (net)                  1   2.5987 
+  u_rx/u_parity_gen/U3/B (XOR2_X1)                            0.0172     0.0162     1.0368 r
+  u_rx/u_parity_gen/U3/Z (XOR2_X1)                            0.0178     0.0483     1.0851 r
+  u_rx/u_parity_gen/parity[3] (net)            1   2.7885 
+  u_rx/u_parity_gen/parity[3] (parity_gen_1)                  0.0000     0.0000     1.0851 r
+  u_rx/calc_parity[3] (net) 
+  u_rx/U21/B (XNOR2_X1)                                       0.0178     0.0174     1.1025 r
+  u_rx/U21/ZN (XNOR2_X1)                                      0.0133     0.0416     1.1440 r
+  u_rx/n23 (net)                               1   1.8566 
+  u_rx/U13/A4 (NAND4_X1)                                      0.0133     0.0116     1.1556 r
+  u_rx/U13/ZN (NAND4_X1)                                      0.0195     0.0390     1.1946 f
+  u_rx/n8 (net)                                2   3.5845 
+  u_rx/U6/A2 (NOR2_X1)                                        0.0195     0.0128     1.2074 f
+  u_rx/U6/ZN (NOR2_X1)                                        0.0099     0.0289     1.2364 r
+  u_rx/N22 (net)                               1   1.3789 
+  u_rx/rx_valid_reg/D (DFFR_X1)                               0.0099     0.0086     1.2450 r
+  data arrival time                                                                 1.2450
+
+  clock clk (rise edge)                                       0.1000     4.0000     4.0000
+  clock network delay (ideal)                                            0.0000     4.0000
+  clock uncertainty                                                     -0.2500     3.7500
+  u_rx/rx_valid_reg/CK (DFFR_X1)                                                    3.7500 r
+  library setup time                                                    -0.0232     3.7268
+  data required time                                                                3.7268
+  -------------------------------------------------------------------------------------------
+  data required time                                                                3.7268
+  data arrival time                                                                -1.2450
+  -------------------------------------------------------------------------------------------
+  slack (MET)                                                                       2.4818
+
+
+  Startpoint: rx_link_in[6]
+               (input port clocked by clk)
+  Endpoint: u_rx/rx_error_reg
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                     Fanout    Cap      Trans       Incr       Path
+  -------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                       0.1000     0.0000     0.0000
+  clock network delay (ideal)                                            0.0000     0.0000
+  input external delay                                                   0.8000     0.8000 r
+  rx_link_in[6] (in)                                          0.0061     0.0047     0.8047 r
+  rx_link_in[6] (net)                          4   8.6296 
+  u_rx/rx_link_in[6] (rx)                                     0.0000     0.0000     0.8047 r
+  u_rx/rx_link_in[6] (net) 
+  u_rx/u_parity_gen/data[2] (parity_gen_1)                    0.0000     0.0000     0.8047 r
+  u_rx/u_parity_gen/data[2] (net) 
+  u_rx/u_parity_gen/U17/A (XOR2_X1)                           0.0061     0.0214     0.8261 r
+  u_rx/u_parity_gen/U17/Z (XOR2_X1)                           0.0263     0.0530     0.8791 r
+  u_rx/u_parity_gen/n18 (net)                  2   5.3662 
+  u_rx/u_parity_gen/U1/B (XNOR2_X1)                           0.0263     0.0199     0.8990 r
+  u_rx/u_parity_gen/U1/ZN (XNOR2_X1)                          0.0245     0.0520     0.9510 r
+  u_rx/u_parity_gen/n26 (net)                  2   5.2767 
+  u_rx/u_parity_gen/U4/B (XOR2_X1)                            0.0245     0.0186     0.9696 r
+  u_rx/u_parity_gen/U4/Z (XOR2_X1)                            0.0172     0.0510     1.0206 r
+  u_rx/u_parity_gen/n27 (net)                  1   2.5987 
+  u_rx/u_parity_gen/U3/B (XOR2_X1)                            0.0172     0.0162     1.0368 r
+  u_rx/u_parity_gen/U3/Z (XOR2_X1)                            0.0178     0.0483     1.0851 r
+  u_rx/u_parity_gen/parity[3] (net)            1   2.7885 
+  u_rx/u_parity_gen/parity[3] (parity_gen_1)                  0.0000     0.0000     1.0851 r
+  u_rx/calc_parity[3] (net) 
+  u_rx/U21/B (XNOR2_X1)                                       0.0178     0.0174     1.1025 r
+  u_rx/U21/ZN (XNOR2_X1)                                      0.0133     0.0416     1.1440 r
+  u_rx/n23 (net)                               1   1.8566 
+  u_rx/U13/A4 (NAND4_X1)                                      0.0133     0.0116     1.1556 r
+  u_rx/U13/ZN (NAND4_X1)                                      0.0195     0.0390     1.1946 f
+  u_rx/n8 (net)                                2   3.5845 
+  u_rx/U5/B1 (AOI21_X1)                                       0.0195     0.0124     1.2070 f
+  u_rx/U5/ZN (AOI21_X1)                                       0.0148     0.0282     1.2352 r
+  u_rx/n7 (net)                                1   1.8812 
+  u_rx/U4/A (INV_X1)                                          0.0148     0.0117     1.2469 r
+  u_rx/U4/ZN (INV_X1)                                         0.0048     0.0107     1.2576 f
+  u_rx/n1 (net)                                1   1.3068 
+  u_rx/rx_error_reg/D (DFFR_X1)                               0.0048     0.0081     1.2657 f
+  data arrival time                                                                 1.2657
+
+  clock clk (rise edge)                                       0.1000     4.0000     4.0000
+  clock network delay (ideal)                                            0.0000     4.0000
+  clock uncertainty                                                     -0.2500     3.7500
+  u_rx/rx_error_reg/CK (DFFR_X1)                                                    3.7500 r
+  library setup time                                                     0.0023     3.7523
+  data required time                                                                3.7523
+  -------------------------------------------------------------------------------------------
+  data required time                                                                3.7523
+  data arrival time                                                                -1.2657
+  -------------------------------------------------------------------------------------------
+  slack (MET)                                                                       2.4866
+
+
+  Startpoint: rx_link_in[6]
+               (input port clocked by clk)
+  Endpoint: u_rx/state_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                       Fanout    Cap      Trans       Incr       Path
+  -----------------------------------------------------------------------------
+  clock clk (rise edge)                         0.1000     0.0000     0.0000
+  clock network delay (ideal)                              0.0000     0.0000
+  input external delay                                     0.8000     0.8000 f
+  rx_link_in[6] (in)                            0.0049     0.0041     0.8041 f
+  rx_link_in[6] (net)            4   8.3915 
+  u_rx/rx_link_in[6] (rx)                       0.0000     0.0000     0.8041 f
+  u_rx/rx_link_in[6] (net) 
+  u_rx/U12/A2 (NOR3_X1)                         0.0049     0.0152     0.8193 f
+  u_rx/U12/ZN (NOR3_X1)                         0.0277     0.0451     0.8643 r
+  u_rx/n14 (net)                 2   3.7395 
+  u_rx/U19/A1 (NAND4_X1)                        0.0277     0.0128     0.8771 r
+  u_rx/U19/ZN (NAND4_X1)                        0.0144     0.0295     0.9066 f
+  u_rx/n11 (net)                 1   1.1420 
+  u_rx/U17/A2 (OR3_X1)                          0.0144     0.0071     0.9137 f
+  u_rx/U17/ZN (OR3_X1)                          0.0111     0.0716     0.9853 f
+  u_rx/n6 (net)                  2   2.9283 
+  u_rx/U22/A1 (NOR3_X1)                         0.0111     0.0123     0.9976 f
+  u_rx/U22/ZN (NOR3_X1)                         0.0161     0.0262     1.0237 r
+  u_rx/next_state[0] (net)       1   1.3789 
+  u_rx/state_reg_0_/D (DFFR_X1)                 0.0161     0.0086     1.0323 r
+  data arrival time                                                   1.0323
+
+  clock clk (rise edge)                         0.1000     4.0000     4.0000
+  clock network delay (ideal)                              0.0000     4.0000
+  clock uncertainty                                       -0.2500     3.7500
+  u_rx/state_reg_0_/CK (DFFR_X1)                                      3.7500 r
+  library setup time                                      -0.0258     3.7242
+  data required time                                                  3.7242
+  -----------------------------------------------------------------------------
+  data required time                                                  3.7242
+  data arrival time                                                  -1.0323
+  -----------------------------------------------------------------------------
+  slack (MET)                                                         2.6919
+
+
+  Startpoint: rx_link_in[9]
+               (input port clocked by clk)
+  Endpoint: u_rx/state_reg_1_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                       Fanout    Cap      Trans       Incr       Path
+  -----------------------------------------------------------------------------
+  clock clk (rise edge)                         0.1000     0.0000     0.0000
+  clock network delay (ideal)                              0.0000     0.0000
+  input external delay                                     0.8000     0.8000 f
+  rx_link_in[9] (in)                            0.0046     0.0036     0.8036 f
+  rx_link_in[9] (net)            4   7.2660 
+  u_rx/rx_link_in[9] (rx)                       0.0000     0.0000     0.8036 f
+  u_rx/rx_link_in[9] (net) 
+  u_rx/U11/A4 (OR4_X1)                          0.0046     0.0103     0.8139 f
+  u_rx/U11/ZN (OR4_X1)                          0.0123     0.0933     0.9072 f
+  u_rx/n18 (net)                 1   1.6520 
+  u_rx/U10/A1 (NOR4_X1)                         0.0123     0.0103     0.9175 f
+  u_rx/U10/ZN (NOR4_X1)                         0.0286     0.0392     0.9567 r
+  u_rx/n17 (net)                 1   1.8493 
+  u_rx/U24/A3 (NAND3_X1)                        0.0286     0.0115     0.9682 r
+  u_rx/U24/ZN (NAND3_X1)                        0.0092     0.0270     0.9952 f
+  u_rx/n9 (net)                  1   1.1136 
+  u_rx/U23/A1 (AND4_X1)                         0.0092     0.0069     1.0022 f
+  u_rx/U23/ZN (AND4_X1)                         0.0071     0.0341     1.0362 f
+  u_rx/next_state[1] (net)       2   3.1430 
+  u_rx/state_reg_1_/D (DFFR_X1)                 0.0071     0.0095     1.0457 f
+  data arrival time                                                   1.0457
+
+  clock clk (rise edge)                         0.1000     4.0000     4.0000
+  clock network delay (ideal)                              0.0000     4.0000
+  clock uncertainty                                       -0.2500     3.7500
+  u_rx/state_reg_1_/CK (DFFR_X1)                                      3.7500 r
+  library setup time                                       0.0009     3.7509
+  data required time                                                  3.7509
+  -----------------------------------------------------------------------------
+  data required time                                                  3.7509
+  data arrival time                                                  -1.0457
+  -----------------------------------------------------------------------------
+  slack (MET)                                                         2.7052
+
+
+  Startpoint: tx_start (input port clocked by clk)
+  Endpoint: u_tx/tx_link_out_reg_12_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                               Fanout    Cap      Trans       Incr       Path
+  -------------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.1000     0.0000     0.0000
+  clock network delay (ideal)                                      0.0000     0.0000
+  input external delay                                             0.8000     0.8000 r
+  tx_start (in)                                         0.0037     0.0013     0.8013 r
+  tx_start (net)                         2   2.4040 
+  u_tx/tx_start (tx)                                    0.0000     0.0000     0.8013 r
+  u_tx/tx_start (net) 
+  u_tx/U5/A1 (AND2_X1)                                  0.0037     0.0085     0.8099 r
+  u_tx/U5/ZN (AND2_X1)                                  0.0486     0.0778     0.8877 r
+  u_tx/next_state[0] (net)              14  27.5225 
+  u_tx/U25/A (AOI21_X1)                                 0.0486     0.0219     0.9096 r
+  u_tx/U25/ZN (AOI21_X1)                                0.0158     0.0291     0.9387 f
+  u_tx/n17 (net)                         1   1.7717 
+  u_tx/U24/A (INV_X1)                                   0.0158     0.0110     0.9498 f
+  u_tx/U24/ZN (INV_X1)                                  0.0061     0.0155     0.9653 r
+  u_tx/n7 (net)                          1   1.3789 
+  u_tx/tx_link_out_reg_12_/D (DFFR_X1)                  0.0061     0.0086     0.9739 r
+  data arrival time                                                           0.9739
+
+  clock clk (rise edge)                                 0.1000     4.0000     4.0000
+  clock network delay (ideal)                                      0.0000     4.0000
+  clock uncertainty                                               -0.2500     3.7500
+  u_tx/tx_link_out_reg_12_/CK (DFFR_X1)                                       3.7500 r
+  library setup time                                              -0.0217     3.7283
+  data required time                                                          3.7283
+  -------------------------------------------------------------------------------------
+  data required time                                                          3.7283
+  data arrival time                                                          -0.9739
+  -------------------------------------------------------------------------------------
+  slack (MET)                                                                 2.7544
+
+
+  Startpoint: tx_start (input port clocked by clk)
+  Endpoint: u_tx/tx_link_out_reg_4_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                              Fanout    Cap      Trans       Incr       Path
+  ------------------------------------------------------------------------------------
+  clock clk (rise edge)                                0.1000     0.0000     0.0000
+  clock network delay (ideal)                                     0.0000     0.0000
+  input external delay                                            0.8000     0.8000 r
+  tx_start (in)                                        0.0037     0.0013     0.8013 r
+  tx_start (net)                        2   2.4040 
+  u_tx/tx_start (tx)                                   0.0000     0.0000     0.8013 r
+  u_tx/tx_start (net) 
+  u_tx/U5/A1 (AND2_X1)                                 0.0037     0.0085     0.8099 r
+  u_tx/U5/ZN (AND2_X1)                                 0.0486     0.0778     0.8877 r
+  u_tx/next_state[0] (net)             14  27.5225 
+  u_tx/U13/A (AOI21_X1)                                0.0486     0.0219     0.9096 r
+  u_tx/U13/ZN (AOI21_X1)                               0.0158     0.0291     0.9387 f
+  u_tx/n23 (net)                        1   1.7717 
+  u_tx/U12/A (INV_X1)                                  0.0158     0.0110     0.9498 f
+  u_tx/U12/ZN (INV_X1)                                 0.0061     0.0155     0.9653 r
+  u_tx/n13 (net)                        1   1.3789 
+  u_tx/tx_link_out_reg_4_/D (DFFR_X1)                  0.0061     0.0086     0.9739 r
+  data arrival time                                                          0.9739
+
+  clock clk (rise edge)                                0.1000     4.0000     4.0000
+  clock network delay (ideal)                                     0.0000     4.0000
+  clock uncertainty                                              -0.2500     3.7500
+  u_tx/tx_link_out_reg_4_/CK (DFFR_X1)                                       3.7500 r
+  library setup time                                             -0.0217     3.7283
+  data required time                                                         3.7283
+  ------------------------------------------------------------------------------------
+  data required time                                                         3.7283
+  data arrival time                                                         -0.9739
+  ------------------------------------------------------------------------------------
+  slack (MET)                                                                2.7544
+
+Warning: report_timing has satisfied the max_paths criteria. There are 66 further endpoints which have paths of interest with slack less than 100 that were not considered when generating this report. (UITE-502)
 
 1

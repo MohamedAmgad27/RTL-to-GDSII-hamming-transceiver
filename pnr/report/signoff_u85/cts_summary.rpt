@@ -1,0 +1,17 @@
+Information: Updating graph... (UID-83)
+Information: Input delay ('fall') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('rise') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+ 
+****************************************
+Report : clock tree
+Design : transceiver_top
+Version: H-2013.03-ICC
+Date   : Wed Aug 22 15:10:22 2018
+****************************************
+
+
+============= Clock Tree Summary ==============
+Clock                Sinks     CTBuffers ClkCells  Skew      LongestPath TotalDRC   BufferArea
+-----------------------------------------------------------------------------------------------
+clk                  44        0         2         0.0502    0.0528      3              0.0000
+1
