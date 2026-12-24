@@ -1,0 +1,91 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 0.0000
+	-max_paths 10
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Wed Aug 22 14:45:33 2018
+****************************************
+
+
+  Startpoint: rx_link_in[11]
+               (input port clocked by clk)
+  Endpoint: u_rx/rx_error_reg
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  0.1700     0.1700 r
+  rx_link_in[11] (in)                                   0.0065     0.1765 r
+  u_rx/rx_link_in[11] (rx)                              0.0000     0.1765 r
+  u_rx/u_parity_gen/data[7] (parity_gen_1)              0.0000     0.1765 r
+  u_rx/u_parity_gen/U3/Z (XOR2_X1)                      0.0722     0.2487 r
+  u_rx/u_parity_gen/U2/ZN (XNOR2_X1)                    0.0671     0.3159 r
+  u_rx/u_parity_gen/U19/ZN (XNOR2_X1)                   0.0655     0.3813 r
+  u_rx/u_parity_gen/U17/ZN (XNOR2_X1)                   0.0607     0.4420 r
+  u_rx/u_parity_gen/parity[0] (parity_gen_1)            0.0000     0.4420 r
+  u_rx/U53/ZN (XNOR2_X1)                                0.0644     0.5063 r
+  u_rx/U3/ZN (AND4_X1)                                  0.0700     0.5763 r
+  u_rx/U50/ZN (OAI21_X1)                                0.0262     0.6025 f
+  u_rx/rx_error_reg/D (DFFR_X1)                         0.0085     0.6110 f
+  data arrival time                                                0.6110
+
+  clock clk (rise edge)                                 0.8500     0.8500
+  clock network delay (ideal)                           0.0000     0.8500
+  clock uncertainty                                    -0.2500     0.6000
+  u_rx/rx_error_reg/CK (DFFR_X1)                                   0.6000 r
+  library setup time                                   -0.0288     0.5712
+  data required time                                               0.5712
+  ------------------------------------------------------------------------------
+  data required time                                               0.5712
+  data arrival time                                               -0.6110
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                -0.0398
+
+
+  Startpoint: rx_link_in[11]
+               (input port clocked by clk)
+  Endpoint: u_rx/rx_valid_reg
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  0.1700     0.1700 r
+  rx_link_in[11] (in)                                   0.0065     0.1765 r
+  u_rx/rx_link_in[11] (rx)                              0.0000     0.1765 r
+  u_rx/u_parity_gen/data[7] (parity_gen_1)              0.0000     0.1765 r
+  u_rx/u_parity_gen/U3/Z (XOR2_X1)                      0.0722     0.2487 r
+  u_rx/u_parity_gen/U2/ZN (XNOR2_X1)                    0.0671     0.3159 r
+  u_rx/u_parity_gen/U19/ZN (XNOR2_X1)                   0.0655     0.3813 r
+  u_rx/u_parity_gen/U17/ZN (XNOR2_X1)                   0.0607     0.4420 r
+  u_rx/u_parity_gen/parity[0] (parity_gen_1)            0.0000     0.4420 r
+  u_rx/U53/ZN (XNOR2_X1)                                0.0644     0.5063 r
+  u_rx/U52/ZN (NAND4_X1)                                0.0469     0.5533 f
+  u_rx/U51/ZN (NOR2_X1)                                 0.0364     0.5897 r
+  u_rx/rx_valid_reg/D (DFFR_X1)                         0.0090     0.5986 r
+  data arrival time                                                0.5986
+
+  clock clk (rise edge)                                 0.8500     0.8500
+  clock network delay (ideal)                           0.0000     0.8500
+  clock uncertainty                                    -0.2500     0.6000
+  u_rx/rx_valid_reg/CK (DFFR_X1)                                   0.6000 r
+  library setup time                                   -0.0362     0.5638
+  data required time                                               0.5638
+  ------------------------------------------------------------------------------
+  data required time                                               0.5638
+  data arrival time                                               -0.5986
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                -0.0348
+
+
+1

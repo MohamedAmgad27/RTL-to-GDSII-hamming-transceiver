@@ -1,0 +1,277 @@
+Information: linking reference library : /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Back_End/mdb. (PSYN-878)
+Information: Loading local_link_library attribute {NangateOpenCellLibrary_ss0p95vn40c.db}. (MWDC-290)
+
+  Linking design 'transceiver_top'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (5 designs)               transceiver_top.CEL, etc
+  NangateOpenCellLibrary_ss0p95vn40c (library)
+                              /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db
+
+Information: The design has horizontal rows, and Y-symmetry has been used for sites. (MWDC-217)
+Floorplan loading succeeded.
+Load global CTS reference options from NID to stack
+# GUI Debug: Building dc for netlist invalid. -- Time: 59ms
+ 
+****************************************
+Report : design
+        -physical
+Design : transceiver_top
+Version: H-2013.03-ICC
+Date   : Wed Aug 22 14:46:14 2018
+****************************************
+
+****************************** P&R Summary ********************************
+Date : Wed Aug 22 14:46:14 2018
+Machine Host Name: localhost.localdomain
+Working Directory: /home/ahesham/ASIC_Project
+Library Name:      mw_util70
+Cell Name:         transceiver_top.CEL;1
+Design Statistics:
+    Number of Module Cells:        232
+    Number of Pins:                1195
+    Number of IO Pins:             74
+    Number of Nets:                248
+    Average Pins Per Net (Signal): 2.89121
+
+Chip Utilization:
+    Total Std Cell Area:           418.15
+    Core Size:     width 23.56, height 22.40; area 527.74
+    Chip Size:     width 39.56, height 38.40; area 1519.10
+    Std cells utilization:         79.23% 
+    Cell/Core Ratio:               79.23%
+    Cell/Chip Ratio:               27.53%
+    Number of Cell Rows:            16
+
+Master Instantiation:
+	MasterName	Type	InstCount
+	=================================
+	DFFR_X1		STD	43
+	INV_X1		STD	33
+	XOR2_X1		STD	32
+	BUF_X1		STD	25
+	TAP		STD	18
+	NAND2_X1	STD	15
+	AOI22_X1	STD	11
+	AOI21_X1	STD	9
+	XNOR2_X1	STD	8
+	OAI21_X1	STD	7
+	CLKBUF_X2	STD	6
+	MUX2_X1		STD	5
+	AND2_X1		STD	4
+	NOR3_X1		STD	4
+	NAND4_X1	STD	3
+	NOR4_X1		STD	3
+	NAND3_X1	STD	2
+	SDFFR_X1	STD	1
+	NOR2_X1		STD	1
+	AND3_X1		STD	1
+	OR3_X1		STD	1
+	=================================
+
+Timing/Optimization Information:
+
+Global Routing Information:
+
+Track Assignment Information:
+    Number of wires with overlap after iteration 0 = 331 of 432
+
+    Number of wires with overlap after iteration 1 = 176 of 318
+
+    Total metal1 wire length: 17.6
+    Total metal2 wire length: 60.5
+    Total metal3 wire length: 35.0
+    Total metal4 wire length: 19.2
+    Total metal5 wire length: 0.8
+    Total metal6 wire length: 0.0
+    Total metal7 wire length: 0.0
+    Total metal8 wire length: 0.0
+    Total metal9 wire length: 0.0
+    Total metal10 wire length: 0.0
+    Total wire length: 133.1
+
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  494
+
+Detailed Routing Information:
+    
+
+    ---------- Detail route ----------
+
+     
+    Iteration 0: DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	103
+     
+    Iteration 1: DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	0
+     
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  482
+     
+    Cumulative run time upto current stage: Elapsed = 0:00:00 CPU = 0:00:00
+     
+    DR finished with 0 open nets, of which 0 are frozen
+    DR finished with 0 violations
+     
+    DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	0
+    Total number of nets = 225
+    0 open nets, of which 0 are frozen
+    Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                     0 ports without pins of 0 cells connected to 0 nets
+                                     0 ports of 0 cover cells connected to 0 non-pg nets
+    Total number of DRCs = 0
+    Total number of antenna violations = antenna checking not active
+    Total number of voltage-area violations = no voltage-areas defined
+    
+
+     
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  482
+     
+    Cumulative run time upto current stage: Elapsed = 0:00:00 CPU = 0:00:00
+    
+
+    ---------- Eco detail route ----------
+
+     
+    Iteration 0: DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	82
+     
+    Iteration 1: DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	2
+     
+    Iteration 2: DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	0
+    DR finished with 0 violations
+     
+    DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	0
+     
+    Begin timing optimization in DR ...
+
+     
+    Finished timing optimization in DR ...
+
+     
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  494
+     
+    Cumulative run time upto current stage: Elapsed = 0:00:00 CPU = 0:00:00
+     
+    ECO Route finished with 0 open nets, of which 0 are frozen
+    ECO Route finished with 0 violations
+     
+    DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	0
+    Total number of nets = 248
+    0 open nets, of which 0 are frozen
+    Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                     0 ports without pins of 0 cells connected to 0 nets
+                                     0 ports of 0 cover cells connected to 0 non-pg nets
+    Total number of DRCs = 0
+    Total number of antenna violations = antenna checking not active
+    Total number of voltage-area violations = no voltage-areas defined
+    
+
+     
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  494
+     
+    Cumulative run time upto current stage: Elapsed = 0:00:00 CPU = 0:00:00
+     
+    Total Wire Length =                    2496 micron
+    Total Number of Contacts =             1564
+    Total Number of Wires =                1789
+    Total Number of PtConns =              938
+    Total Number of Routable Wires =       1789
+    Total Routable Wire Length =           2462 micron
+    	Layer     metal1 :        153 micron
+    	Layer     metal2 :        984 micron
+    	Layer     metal3 :        917 micron
+    	Layer     metal4 :        339 micron
+    	Layer     metal5 :        104 micron
+    	Layer     metal6 :          0 micron
+    	Layer     metal7 :          0 micron
+    	Layer     metal8 :          0 micron
+    	Layer     metal9 :          0 micron
+    	Layer    metal10 :          0 micron
+    	Via        VIA45 :         53
+    	Via        VIA34 :        217
+    	Via        VIA23 :        567
+    	Via   VIA23(rot) :         10
+    	Via        VIA12 :        186
+    	Via   VIA12(rot) :        531
+     
+    Redundant via conversion report:
+    --------------------------------
+
+      Total optimized via conversion rate =  0.00% (0 / 1564 vias)
+     
+        Layer via1       =  0.00% (0      / 717     vias)
+            Un-optimized = 100.00% (717     vias)
+        Layer via2       =  0.00% (0      / 577     vias)
+            Un-optimized = 100.00% (577     vias)
+        Layer via3       =  0.00% (0      / 217     vias)
+            Un-optimized = 100.00% (217     vias)
+        Layer via4       =  0.00% (0      / 53      vias)
+            Un-optimized = 100.00% (53      vias)
+     
+      Total double via conversion rate    =  0.00% (0 / 1564 vias)
+     
+        Layer via1       =  0.00% (0      / 717     vias)
+        Layer via2       =  0.00% (0      / 577     vias)
+        Layer via3       =  0.00% (0      / 217     vias)
+        Layer via4       =  0.00% (0      / 53      vias)
+     
+
+DRC information: 
+      Total error number: 0
+
+Ring Wiring Statistics:
+    metal7 Wire Length(count):                152.24(4)
+    metal8 Wire Length(count):                147.60(4)
+  ==============================================
+    Total Wire Length(count):                 299.84(8)
+    Number of via7 Contacts:              8
+  ==============================================
+    Total Number of Contacts:        8
+
+Stripe Wiring Statistics:
+
+User Wiring Statistics:
+
+PG follow-pin Wiring Statistics:
+
+Signal Wiring Statistics:
+    metal1 Wire Length(count):                155.66(191)
+    metal2 Wire Length(count):                989.46(1897)
+    metal3 Wire Length(count):                916.64(518)
+    metal4 Wire Length(count):                338.79(157)
+    metal5 Wire Length(count):                104.22(28)
+  ==============================================
+    Total Wire Length(count):                2504.78(2791)
+
+      Mask Name      Contact Code    Number Of Contacts    Percentage
+        via1           VIA12(1)               717	        100
+        via2           VIA23(2)               577	        100
+        via3           VIA34(3)               217	        100
+        via4           VIA45(4)                53	        100
+  ==============================================
+    Total Number of Contacts:     1564
+
+  Horizontal/Vertical Wire Distribution:
+    Layer      Hor. Wire (% of Hor.)     Ver. Wire (% of Ver.)
+    metal1           145.40 (11.64%)            10.26 ( 0.82%)
+    metal2            96.04 ( 7.69%)           893.43 (71.18%)
+    metal3           896.68 (71.75%)            19.96 ( 1.59%)
+    metal4             7.33 ( 0.59%)           331.46 (26.41%)
+    metal5           104.22 ( 8.34%)             0.00 ( 0.00%)
+  ==============================================================
+    Total           1249.67                   1255.11
+1

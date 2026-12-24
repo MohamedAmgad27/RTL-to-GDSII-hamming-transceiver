@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : area
+Design : transceiver_top
+Version: H-2013.03
+Date   : Wed Aug 22 14:44:37 2018
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    NangateOpenCellLibrary_ss0p95vn40c (File: /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db)
+
+Number of ports:                           58
+Number of nets:                            58
+Number of cells:                            2
+Number of combinational cells:              0
+Number of sequential cells:                 0
+Number of macros:                           0
+Number of buf/inv:                          0
+Number of references:                       2
+
+Combinational area:        162.791999
+Buf/Inv area:               21.014000
+Noncombinational area:     235.410007
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:           398.202006
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ------------
+transceiver_top                    398.2020    100.0    0.0000     0.0000  0.0000  transceiver_top
+u_rx                               165.9840     41.7   55.8600    79.8000  0.0000  rx
+u_rx/u_parity_gen                   30.3240      7.6   30.3240     0.0000  0.0000  parity_gen_1
+u_tx                               232.2180     58.3   47.8800   155.6100  0.0000  tx
+u_tx/u_parity_gen                   28.7280      7.2   28.7280     0.0000  0.0000  parity_gen_0
+--------------------------------  ---------  -------  --------  ---------  ------  ------------
+Total                                                 162.7920   235.4100  0.0000
+
+1

@@ -1,0 +1,27 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Wed Aug 22 14:49:25 2018
+****************************************
+
+
+
+   min_delay/hold ('clk' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   u_tx/tx_busy_reg/SE                                        0.00  (VIOLATED: increase significant digits)
+
+
+   max_area
+
+                             Required        Actual
+   Design                       Area           Area          Slack
+   -----------------------------------------------------------------
+   transceiver_top              0.00         418.95        -418.95  (VIOLATED)
+
+
+1

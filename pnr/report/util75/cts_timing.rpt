@@ -1,0 +1,39 @@
+ 
+****************************************
+Report : clock timing
+        -type summary
+Design : transceiver_top
+Version: H-2013.03-ICC
+Date   : Wed Aug 22 14:47:53 2018
+****************************************
+
+  Clock: clk
+----------------------------------------------------------------------------
+  Maximum setup launch latency:
+      u_rx/rx_data_reg_2_/CK                                 0.03      wrp-+
+
+  Minimum setup capture latency:
+      u_tx/state_reg_0_/CK                                   0.03      wrp-+
+
+  Minimum hold launch latency:
+      u_tx/state_reg_0_/CK                                   0.03      brp-+
+
+  Maximum hold capture latency:
+      u_rx/rx_data_reg_2_/CK                                 0.03      brp-+
+
+  Maximum active transition:
+      u_rx/rx_data_reg_2_/CK                                 0.01      wrp-+
+
+  Minimum active transition:
+      u_tx/state_reg_0_/CK                                   0.01      brp-+
+
+  Maximum setup skew:
+      u_rx/state_reg_0_/CK                                             wrp-+
+      u_rx/rx_data_reg_7_/CK                                 0.00      wrp-+
+
+  Maximum hold skew:
+      u_tx/data_reg_reg_3_/CK                                          brp-+
+      u_tx/tx_link_out_reg_7_/CK                             0.01      brp-+
+----------------------------------------------------------------------------
+
+1

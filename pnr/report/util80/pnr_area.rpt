@@ -1,0 +1,46 @@
+ 
+****************************************
+Report : area
+Design : transceiver_top
+Version: H-2013.03-ICC
+Date   : Wed Aug 22 14:48:53 2018
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary_ss0p95vn40c (File: /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db)
+
+Number of ports:                           60
+Number of nets:                            61
+Number of cells:                            3
+Number of combinational cells:              1
+Number of sequential cells:                 0
+Number of macros:                           0
+Number of buf/inv:                          1
+Number of references:                       3
+
+Combinational area:        183.539999
+Buf/Inv area:               44.688000
+Noncombinational area:     235.410007
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:           418.950006
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ------------
+transceiver_top                    418.9500    100.0    0.7980     0.0000  0.0000  transceiver_top
+u_rx                               172.6340     41.2   64.1060    79.8000  0.0000  rx
+u_rx/u_parity_gen                   28.7280      6.9   28.7280     0.0000  0.0000  parity_gen_1
+u_tx                               245.5180     58.6   61.1800   155.6100  0.0000  tx
+u_tx/u_parity_gen                   28.7280      6.9   28.7280     0.0000  0.0000  parity_gen_0
+--------------------------------  ---------  -------  --------  ---------  ------  ------------
+Total                                                 183.5400   235.4100  0.0000
+
+1

@@ -18,6 +18,8 @@ alib-52/
 command.log
 default.svf
 filenames.log
+sim/gls_*/work/
+pnr/mw_*/
 
 # OS / Editor
 .DS_Store

@@ -1,0 +1,58 @@
+Create error cell transceiver_top_lvs.err ...
+
+-- LVS START : --
+** Total SHORT Nets are 0.
+
+-- LVS END : --
+Elapsed =    0:00:00, CPU =    0:00:00
+
+-- LVS START : --
+Total area error in layer 0 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 1 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 2 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 3 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 4 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 5 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 6 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 7 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 8 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 9 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 10 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 11 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 12 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 13 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 14 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 15 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+ERROR : Logical Net VSS is open.
+	Node 3 is in the region ((0,0),(39,38)).
+	Node 282 is in the region ((8,28),(31,29)).
+	Node 285 is in the region ((8,25),(31,26)).
+	Node 288 is in the region ((8,22),(31,23)).
+	Node 289 is in the region ((8,20),(31,21)).
+	Node 290 is in the region ((8,17),(31,18)).
+	Node 292 is in the region ((8,14),(31,15)).
+	Node 296 is in the region ((8,11),(31,12)).
+	Node 300 is in the region ((8,8),(31,9)).
+	Total seperated nodes are 9.
+	Potential connection region ((7, 8), (32, 29)).
+ERROR : Logical Net VDD is open.
+	Node 2 is in the region ((0,0),(39,38)).
+	Node 283 is in the region ((8,29),(31,30)).
+	Node 284 is in the region ((8,27),(31,28)).
+	Node 286 is in the region ((8,24),(31,25)).
+	Node 287 is in the region ((8,21),(31,22)).
+	Node 291 is in the region ((8,18),(31,19)).
+	Node 293 is in the region ((8,15),(31,16)).
+	Node 294 is in the region ((8,13),(31,14)).
+	Node 297 is in the region ((8,10),(31,11)).
+	Node 301 is in the region ((8,7),(31,8)).
+	Total seperated nodes are 10.
+	Potential connection region ((7, 7), (32, 30)).
+** Total OPEN Nets are 2.
+** Total Electrical Equivalent Error are 0.
+** Total Must Joint Error are 0.
+
+-- LVS END : --
+Elapsed =    0:00:00, CPU =    0:00:00
+Update error cell ...
+1

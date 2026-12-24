@@ -1,0 +1,42 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-slack_lesser_than 0.0000
+	-max_paths 10
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Wed Aug 22 14:49:25 2018
+****************************************
+
+
+  Startpoint: u_tx/state_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_tx/tx_busy_reg
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0174     0.0174
+  u_tx/state_reg_0_/CK (DFFR_X1)         0.0000     0.0174 r
+  u_tx/state_reg_0_/QN (DFFR_X1)         0.0422 &   0.0596 f
+  u_tx/tx_busy_reg/SE (SDFFR_X1)         0.0001 &   0.0597 f
+  data arrival time                                 0.0597
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0232     0.0232
+  clock uncertainty                      0.0500     0.0732
+  u_tx/tx_busy_reg/CK (SDFFR_X1)                    0.0732 r
+  library hold time                     -0.0118     0.0614
+  data required time                                0.0614
+  ---------------------------------------------------------------
+  data required time                                0.0614
+  data arrival time                                -0.0597
+  ---------------------------------------------------------------
+  slack (VIOLATED)                                 -0.0018
+
+
+1

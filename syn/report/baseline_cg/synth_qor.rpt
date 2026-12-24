@@ -1,0 +1,78 @@
+ 
+****************************************
+Report : qor
+Design : transceiver_top
+Version: H-2013.03
+Date   : Wed Aug 22 14:44:23 2018
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:               1.00
+  Critical Path Length:          0.10
+  Critical Path Slack:           0.85
+  Critical Path Clk Period:      4.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          6
+  Hierarchical Port Count:         96
+  Leaf Cell Count:                140
+  Buf/Inv Cell Count:              18
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:        94
+  Sequential Cell Count:           46
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      114.645999
+  Noncombinational Area:   240.730008
+  Buf/Inv Area:             10.374000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:               355.376006
+  Design Area:             355.376006
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           172
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: localhost.localdomain
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.02
+  Logic Optimization:                  0.08
+  Mapping Optimization:                0.16
+  -----------------------------------------
+  Overall Compile Time:                0.59
+  Overall Compile Wall Clock Time:     1.04
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

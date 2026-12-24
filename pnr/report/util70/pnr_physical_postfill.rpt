@@ -1,0 +1,327 @@
+ 
+****************************************
+Report : design
+        -physical
+Design : transceiver_top
+Version: H-2013.03-ICC
+Date   : Wed Aug 22 14:46:16 2018
+****************************************
+
+	Parasitic source    : LPE
+	Parasitic mode      : RealRC
+	Extraction mode     : MIN_MAX
+	Extraction derating : -40/-40/-40
+****************************** P&R Summary ********************************
+Date : Wed Aug 22 14:46:16 2018
+Machine Host Name: localhost.localdomain
+Working Directory: /home/ahesham/ASIC_Project
+Library Name:      mw_util70
+Cell Name:         transceiver_top.CEL;1
+Design Statistics:
+    Number of Module Cells:        491
+    Number of Pins:                1713
+    Number of IO Pins:             74
+    Number of Nets:                248
+    Average Pins Per Net (Signal): 2.89121
+
+Chip Utilization:
+    Total Std Cell Area:           418.15
+    Core Size:     width 23.56, height 22.40; area 527.74
+    Chip Size:     width 39.56, height 38.40; area 1519.10
+    Std cells utilization:         79.23% 
+    Cell/Core Ratio:               79.23%
+    Cell/Chip Ratio:               27.53%
+    Number of Cell Rows:            16
+
+Master Instantiation:
+	MasterName	Type	InstCount
+	=================================
+	FILLCELL_X2	STD	224
+	DFFR_X1		STD	43
+	FILLCELL_X4	STD	34
+	INV_X1		STD	33
+	XOR2_X1		STD	32
+	BUF_X1		STD	25
+	TAP		STD	18
+	NAND2_X1	STD	15
+	AOI22_X1	STD	11
+	AOI21_X1	STD	9
+	XNOR2_X1	STD	8
+	OAI21_X1	STD	7
+	CLKBUF_X2	STD	6
+	MUX2_X1		STD	5
+	AND2_X1		STD	4
+	NOR3_X1		STD	4
+	NAND4_X1	STD	3
+	NOR4_X1		STD	3
+	NAND3_X1	STD	2
+	FILLCELL_X16	STD	1
+	SDFFR_X1	STD	1
+	NOR2_X1		STD	1
+	AND3_X1		STD	1
+	OR3_X1		STD	1
+	=================================
+
+Timing/Optimization Information:
+
+Global Routing Information:
+    layer metal1, dir Hor, min width = 0.06, min space = 0.06 pitch = 0.14
+    layer metal2, dir Ver, min width = 0.07, min space = 0.07 pitch = 0.19
+    layer metal3, dir Hor, min width = 0.07, min space = 0.07 pitch = 0.38
+    layer metal4, dir Ver, min width = 0.14, min space = 0.14 pitch = 0.38
+    layer metal5, dir Hor, min width = 0.14, min space = 0.14 pitch = 0.76
+    layer metal6, dir Ver, min width = 0.14, min space = 0.14 pitch = 0.76
+    layer metal7, dir Hor, min width = 0.40, min space = 0.40 pitch = 1.52
+    layer metal8, dir Ver, min width = 0.40, min space = 0.40 pitch = 1.52
+    layer metal9, dir Hor, min width = 0.80, min space = 0.80 pitch = 3.04
+    layer metal10, dir Ver, min width = 0.80, min space = 0.80 pitch = 3.04
+     
+    Average gCell capacity  6.67	 on layer (1)	 metal1
+    Average gCell capacity  7.35	 on layer (2)	 metal2
+    Average gCell capacity  3.67	 on layer (3)	 metal3
+    Average gCell capacity  3.68	 on layer (4)	 metal4
+    Average gCell capacity  1.85	 on layer (5)	 metal5
+    Average gCell capacity  1.82	 on layer (6)	 metal6
+    Average gCell capacity  0.67	 on layer (7)	 metal7
+    Average gCell capacity  0.68	 on layer (8)	 metal8
+    Average gCell capacity  0.44	 on layer (9)	 metal9
+    Average gCell capacity  0.43	 on layer (10)	 metal10
+     
+    Initial. Both Dirs: Overflow =    27 Max = 2 GRCs =    47 (2.89%)
+    Initial. H routing: Overflow =    21 Max = 2 (GRCs =  3) GRCs =    38 (4.68%)
+    Initial. V routing: Overflow =     5 Max = 1 (GRCs =  3) GRCs =     9 (1.11%)
+     
+    phase1. Both Dirs: Overflow =    12 Max = 1 GRCs =    32 (1.97%)
+    phase1. H routing: Overflow =     7 Max = 1 (GRCs =  5) GRCs =    24 (2.96%)
+    phase1. V routing: Overflow =     5 Max = 1 (GRCs =  3) GRCs =     8 (0.99%)
+     
+    phase2. Both Dirs: Overflow =    10 Max = 1 GRCs =    24 (1.48%)
+    phase2. H routing: Overflow =     5 Max = 1 (GRCs =  4) GRCs =    17 (2.09%)
+    phase2. V routing: Overflow =     5 Max = 1 (GRCs =  4) GRCs =     7 (0.86%)
+     
+    phase3. Both Dirs: Overflow =    10 Max = 1 GRCs =    24 (1.48%)
+    phase3. H routing: Overflow =     5 Max = 1 (GRCs =  4) GRCs =    17 (2.09%)
+    phase3. V routing: Overflow =     5 Max = 1 (GRCs =  4) GRCs =     7 (0.86%)
+     
+    Total Wire Length = 754.10
+    Layer metal1 wire length = 28.47
+    Layer metal2 wire length = 465.50
+    Layer metal3 wire length = 177.11
+    Layer metal4 wire length = 36.71
+    Layer metal5 wire length = 46.32
+    Layer metal6 wire length = 0.00
+    Layer metal7 wire length = 0.00
+    Layer metal8 wire length = 0.00
+    Layer metal9 wire length = 0.00
+    Layer metal10 wire length = 0.00
+    Total Number of Contacts = 623
+    Via VIA12 count = 345
+    Via VIA23 count = 217
+    Via VIA34 count = 31
+    Via VIA45 count = 30
+    Via VIA56 count = 0
+    Via VIA67 count = 0
+    Via VIA78 count = 0
+    Via VIA89 count = 0
+    Via VIA910 count = 0
+     
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  494
+
+Track Assignment Information:
+    Number of wires with overlap after iteration 0 = 1519 of 1778
+
+    Number of wires with overlap after iteration 1 = 907 of 1302
+
+    Total metal1 wire length: 77.8
+    Total metal2 wire length: 420.9
+    Total metal3 wire length: 260.2
+    Total metal4 wire length: 141.9
+    Total metal5 wire length: 44.5
+    Total metal6 wire length: 0.0
+    Total metal7 wire length: 0.0
+    Total metal8 wire length: 0.0
+    Total metal9 wire length: 0.0
+    Total metal10 wire length: 0.0
+    Total wire length: 945.2
+
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  497
+
+Detailed Routing Information:
+    
+
+    ---------- Detail route ----------
+
+     
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  497
+     
+    Cumulative run time upto current stage: Elapsed = 0:00:00 CPU = 0:00:00
+     
+    DR finished with 0 open nets, of which 0 are frozen
+    DR finished with 0 violations
+     
+    DRC-SUMMARY:
+    	@@@@@@@ TOTAL VIOLATIONS =	0
+    Total number of nets = 248
+    0 open nets, of which 0 are frozen
+    Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                     0 ports without pins of 0 cells connected to 0 nets
+                                     0 ports of 0 cover cells connected to 0 non-pg nets
+    Total number of DRCs = 0
+    Total number of antenna violations = antenna checking not active
+    Total number of voltage-area violations = no voltage-areas defined
+    
+
+     
+    Elapsed real time: 0:00:00
+    Elapsed cpu time: sys = 0:00:00 usr = 0:00:00 total = 0:00:00
+    Total Proc Memory(MB):  497
+     
+    Cumulative run time upto current stage: Elapsed = 0:00:00 CPU = 0:00:00
+     
+    Total Wire Length =                    2709 micron
+    Total Number of Contacts =             1661
+    Total Number of Wires =                1978
+    Total Number of PtConns =              650
+    Total Number of Routable Wires =       1978
+    Total Routable Wire Length =           2663 micron
+    	Layer         metal1 :        163 micron
+    	Layer         metal2 :       1037 micron
+    	Layer         metal3 :        971 micron
+    	Layer         metal4 :        409 micron
+    	Layer         metal5 :        123 micron
+    	Layer         metal6 :          7 micron
+    	Layer         metal7 :          0 micron
+    	Layer         metal8 :          0 micron
+    	Layer         metal9 :          0 micron
+    	Layer        metal10 :          0 micron
+    	Via        VIA56_2x1 :          4
+    	Via        VIA45_1x2 :         63
+    	Via        VIA45_2x1 :          2
+    	Via            VIA34 :          2
+    	Via   VIA34(rot)_2x1 :         23
+    	Via   VIA34(rot)_1x2 :         71
+    	Via        VIA34_1x2 :        155
+    	Via        VIA34_2x1 :         17
+    	Via            VIA23 :          5
+    	Via   VIA23(rot)_2x1 :         59
+    	Via   VIA23(rot)_1x2 :        385
+    	Via        VIA23_2x1 :         19
+    	Via        VIA23_1x2 :        135
+    	Via            VIA12 :         30
+    	Via       VIA12(rot) :         32
+    	Via   VIA12(rot)_2x1 :        226
+    	Via   VIA12(rot)_1x2 :        238
+    	Via        VIA12_1x2 :        132
+    	Via        VIA12_2x1 :         63
+     
+    Redundant via conversion report:
+    --------------------------------
+
+      Total optimized via conversion rate = 95.85% (1592 / 1661 vias)
+     
+        Layer via1       = 91.40% (659    / 721     vias)
+            Weight 1     = 91.40% (659     vias)
+            Un-optimized =  8.60% (62      vias)
+        Layer via2       = 99.17% (598    / 603     vias)
+            Weight 1     = 99.17% (598     vias)
+            Un-optimized =  0.83% (5       vias)
+        Layer via3       = 99.25% (266    / 268     vias)
+            Weight 1     = 99.25% (266     vias)
+            Un-optimized =  0.75% (2       vias)
+        Layer via4       = 100.00% (65     / 65      vias)
+            Weight 1     = 100.00% (65      vias)
+            Un-optimized =  0.00% (0       vias)
+        Layer via5       = 100.00% (4      / 4       vias)
+            Weight 1     = 100.00% (4       vias)
+            Un-optimized =  0.00% (0       vias)
+     
+      Total double via conversion rate    = 95.85% (1592 / 1661 vias)
+     
+        Layer via1       = 91.40% (659    / 721     vias)
+        Layer via2       = 99.17% (598    / 603     vias)
+        Layer via3       = 99.25% (266    / 268     vias)
+        Layer via4       = 100.00% (65     / 65      vias)
+        Layer via5       = 100.00% (4      / 4       vias)
+     
+
+DRC information: 
+      Total error number: 0
+
+Ring Wiring Statistics:
+    metal7 Wire Length(count):                152.24(4)
+    metal8 Wire Length(count):                147.60(4)
+  ==============================================
+    Total Wire Length(count):                 299.84(8)
+    Number of via7 Contacts:              8
+  ==============================================
+    Total Number of Contacts:        8
+
+Stripe Wiring Statistics:
+
+User Wiring Statistics:
+
+PG follow-pin Wiring Statistics:
+
+Signal Wiring Statistics:
+    metal1 Wire Length(count):                168.42(212)
+    metal2 Wire Length(count):               1046.14(1474)
+    metal3 Wire Length(count):                971.57(564)
+    metal4 Wire Length(count):                408.75(432)
+    metal5 Wire Length(count):                122.64(42)
+    metal6 Wire Length(count):                  6.99(3)
+  ==============================================
+    Total Wire Length(count):                2724.51(2727)
+
+      Mask Name      Contact Code    Number Of Contacts    Percentage
+        via1           VIA12(1)                62	        8.6
+        via1_2x1       VIA12(1)               301	       41.7
+        via1_1x2       VIA12(1)               358	       49.7
+ Default via for layer via1:                   8.6%
+ Yield-optmized via for layer via1:            91.4%
+
+        via2           VIA23(2)                 5	      0.829
+        via2_2x1       VIA23(2)               404	         67
+        via2_1x2       VIA23(2)               194	       32.2
+ Default via for layer via2:                   0.829%
+ Yield-optmized via for layer via2:            99.2%
+
+        via3           VIA34(3)                 2	      0.746
+        via3_2x1       VIA34(3)                88	       32.8
+        via3_1x2       VIA34(3)               178	       66.4
+ Default via for layer via3:                   0.746%
+ Yield-optmized via for layer via3:            99.3%
+
+        via4_2x1       VIA45(4)                 2	       3.08
+        via4_1x2       VIA45(4)                63	       96.9
+ Default via for layer via4:                   0%
+ Yield-optmized via for layer via4:            100%
+
+        via5_2x1       VIA56(5)                 4	        100
+ Default via for layer via5:                   0%
+ Yield-optmized via for layer via5:            100%
+
+
+ Double Via rate for all layers:           95.8%
+  ==============================================
+    Total Number of Contacts:     1661
+
+  Horizontal/Vertical Wire Distribution:
+    Layer      Hor. Wire (% of Hor.)     Ver. Wire (% of Ver.)
+    metal1           160.29 (11.87%)             8.13 ( 0.59%)
+    metal2           110.88 ( 8.21%)           935.26 (68.08%)
+    metal3           941.75 (69.73%)            29.82 ( 2.17%)
+    metal4            17.52 ( 1.30%)           391.23 (28.48%)
+    metal5           119.30 ( 8.83%)             3.34 ( 0.24%)
+    metal6             0.91 ( 0.07%)             6.08 ( 0.44%)
+  ==============================================================
+    Total           1350.66                   1373.86
+
+LVS Run Time:
+    Elapsed =    0:00:00, CPU =    0:00:00
+1

@@ -1,0 +1,81 @@
+ 
+****************************************
+Report : qor
+Design : transceiver_top
+Version: H-2013.03-ICC
+Date   : Wed Aug 22 14:48:17 2018
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:               8.00
+  Critical Path Length:          0.33
+  Critical Path Slack:           0.22
+  Critical Path Clk Period:      1.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          4
+  Hierarchical Port Count:         98
+  Leaf Cell Count:                215
+  Buf/Inv Cell Count:              65
+  CT Buf/Inv Cell Count:            6
+  Combinational Cell Count:       171
+  Sequential Cell Count:           44
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      183.539999
+  Noncombinational Area:   235.410007
+  Buf/Inv Area:             44.688000
+  Net Area:                  0.000000
+  Net XLength        :        1400.44
+  Net YLength        :        1451.41
+  -----------------------------------
+  Cell Area:               418.950006
+  Design Area:             418.950006
+  Net Length        :         2851.86
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           249
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: localhost.localdomain
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.00
+  Logic Optimization:                  0.00
+  Mapping Optimization:                0.24
+  -----------------------------------------
+  Overall Compile Time:                0.28
+  Overall Compile Wall Clock Time:     0.30
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0  (with Crosstalk delta delays)
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0  (with Crosstalk delta delays)
+
+  --------------------------------------------------------------------
+
+
+1

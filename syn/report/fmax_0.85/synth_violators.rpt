@@ -1,0 +1,27 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : transceiver_top
+Version: H-2013.03
+Date   : Wed Aug 22 14:44:37 2018
+****************************************
+
+
+   min_delay/hold ('clk' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   u_tx/tx_busy_reg/SI          0.07           0.05 f        -0.01  (VIOLATED)
+
+
+   max_area
+
+                             Required        Actual
+   Design                      Area           Area           Slack
+   -----------------------------------------------------------------
+   transceiver_top              0.00         398.20        -398.20  (VIOLATED)
+
+
+1

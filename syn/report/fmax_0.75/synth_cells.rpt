@@ -1,0 +1,24 @@
+ 
+****************************************
+Report : cell
+Design : transceiver_top
+Version: H-2013.03
+Date   : Wed Aug 22 14:36:20 2018
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+u_rx                      rx                              175.560002
+                                                                    h, n
+u_tx                      tx                              233.814005
+                                                                    h, n
+--------------------------------------------------------------------------------
+Total 2 cells                                             409.374006
+1
