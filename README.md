@@ -54,7 +54,7 @@ All metrics below are extracted directly from real Synopsys, Hercules, ModelSim,
 | Core Area / Pre-Fill Utilization | — | — | `22.61 × 22.40 µm` (`506.46 µm²`, **93.33%**, 16 rows) |
 | Die Area | — | — | `27.61 × 27.40 µm` (**`756.51 µm²`**) |
 | Wirelength / Vias | WLM `5K_hvratio_1_1` | WLM `5K_hvratio_1_1` | `1,875 µm` (`M1–M5`, `M6–M10` unused), `1,490` vias |
-| SPEF RC Annotation | — | — | **100%** (`249 / 249` nets) |
+| SPEF RC Annotation | — | — | **100%** (`257 / 257` nets) |
 | Physical Verification | — | — | Zroute `0` DRC / `0` opens · Hercules `0` DRC (`-ignore_density`) · LVS `0` shorts |
 | Formality Equivalence | `SUCCEEDED` (**73/73**) | `SUCCEEDED` (**73/73**) | `SUCCEEDED` (**73/73**) |
 | ModelSim SDF GLS | `PASS` (`7,509` checks, `0` errors, `4,253/4,253` MATLAB) | Verified via FM + STA | `PASS` (`7,509` checks, `0` errors, `4,253/4,253` MATLAB) |
