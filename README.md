@@ -1,7 +1,7 @@
 # RTL-to-GDSII Implementation of a 15-Bit Fixed-Frame Hamming (15,11) Error-Detecting Packet Transceiver
 
 **Ain Shams University — Faculty of Engineering**  
-Electronics and Communications Engineering Department · **ECE 413s / CSE 419s (Fall 2026)**
+**ECE 413s / CSE 419s (Fall 2026)**
 
 Full end-to-end ASIC implementation—from MATLAB golden modeling and Verilog-2001 RTL through Synopsys logic synthesis, formal verification, multi-corner STA, SDF gate-level simulation, IC Compiler I place-and-route, physical DRC/LVS, RC extraction (SPEF), and final GDSII—targeting the **45 nm Nangate OpenCell / FreePDK45 (10-metal)** library.
 
