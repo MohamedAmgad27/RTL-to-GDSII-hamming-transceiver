@@ -118,7 +118,8 @@ make all
 
 # Or run individual stages
 make dirs          # Create output/report/log directories
-make sim_rtl       # Run RTL simulation in ModelSim (4,253 MATLAB vectors)
+make matlab        # Run MATLAB/Octave golden model (or verify pre-generated 4,253 vectors)
+make sim_rtl       # Run RTL simulation in ModelSim + automated 4,253-vector MATLAB diff check
 make syn           # Design Compiler synthesis (ungated)
 make power         # Design Compiler clock-gated synthesis (-gate_clock)
 make formal        # Formality RTL vs. gate-level equivalence check
